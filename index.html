@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8">
+<title>태린쌤 안무 월드컵</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<meta name="description" content="둘이 영상 보면서 하나씩 올려요. 최애 안무는?">
+<meta property="og:type" content="website">
+<meta property="og:title" content="태린쌤 안무 이상형 월드컵">
+<meta property="og:description" content="둘이 영상 보면서 하나씩 올려요. 최애 안무는?">
+<meta property="og:image" content="https://i.ytimg.com/vi/10fXBiKQg_A/hqdefault.jpg">
+<meta name="theme-color" content="#ff6547">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Black+Han+Sans&family=Gothic+A1:wght@500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--ink:#17121f;--coral:#ff6547;--lilac:#cbbcff;--white:#fff;--soft:#efeaff;--d:"Black Han Sans","Apple SD Gothic Neo","Malgun Gothic",sans-serif;--b:"Gothic A1","Apple SD Gothic Neo","Malgun Gothic",sans-serif}
+*{box-sizing:border-box;min-width:0}
+[hidden]{display:none!important}
+body{margin:0;background:var(--white);color:var(--ink);font:500 16px/1.5 var(--b);overflow-x:clip;word-break:keep-all;overflow-wrap:anywhere}
+h1,h2,h3{font-family:var(--d);font-weight:400;line-height:1.08;margin:0}
+button,input,select{font:inherit;color:inherit}
+button{touch-action:manipulation;cursor:pointer;border:0;background:none;min-height:44px}
+:focus-visible{outline:3px solid var(--ink);outline-offset:2px}
+.w{max-width:1240px;margin:0 auto;padding-inline:20px}
+.dark{background:var(--ink);color:#fff;border-radius:999px;padding:8px 22px;font-weight:800}
+.line{border:2px solid var(--ink);border-radius:999px;padding:6px 16px;font-weight:700}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+
+/* setup */
+#tip{background:var(--ink);color:#fff;font-size:15px}
+#tip .w{padding-block:14px;display:grid;gap:8px}
+#tip code{display:block;background:#2d2539;padding:10px 12px;border-radius:8px;font-size:13px;overflow-x:auto;white-space:pre}
+#tip button{color:var(--ink);background:var(--lilac);border-radius:999px;padding:4px 16px;font-weight:800;justify-self:start}
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);min-height:520px}
+.hero>.t{background:var(--coral);padding:48px max(20px,calc((100vw - 1240px)/2 + 20px));padding-right:40px;display:flex;flex-direction:column;justify-content:center;gap:18px}
+.hero h1{font-size:clamp(40px,5.2vw,72px)}
+.hero p{margin:0;font-size:17px;max-width:32em}
+.go{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.go .dark{font:400 24px/1.2 var(--d);padding:14px 34px}
+#mosaic{background:var(--ink);display:grid;grid-template-columns:repeat(3,minmax(0,1fr));grid-template-rows:repeat(4,minmax(0,1fr));gap:3px;max-height:640px;overflow:hidden}
+#mosaic div{background:var(--lilac) center/cover;min-height:90px;display:flex;align-items:end;font-size:13px;font-weight:800;color:#fff;line-height:1.2}
+#mosaic div.nt{background:var(--coral);color:var(--ink);font:400 20px/1.1 var(--d);align-items:center}#mosaic .nt span{background:none;padding:10px}
+#mosaic span{padding:18px 8px 6px;width:100%;background:linear-gradient(#0000,#000c)}
+.set{background:var(--lilac)}
+.set .w{padding-block:32px;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,480px),1fr));gap:28px 48px}
+.set h2{font-size:22px;margin-bottom:10px}
+.seg{display:flex;flex-wrap:wrap;gap:6px}
+.seg button{background:#fff;border-radius:999px;padding:6px 16px;font-weight:700}
+.seg button[aria-pressed=true]{background:var(--ink);color:#fff}
+.set small{display:block;margin-top:8px;font-size:14px}
+.names{display:flex;gap:8px;margin-top:10px}
+input[type=text],input[type=search],input[type=url]{width:100%;min-height:44px;border:2px solid var(--ink);border-radius:10px;padding:6px 12px;background:#fff;font-size:16px}
+.pool{padding-block:36px 72px}
+.pool .top{display:flex;flex-wrap:wrap;gap:12px 24px;align-items:end;margin-bottom:16px}
+.pool h2{font-size:32px;flex:1 1 260px}
+.pool h2+*{flex:1 1 280px}
+.tabs{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:14px}
+.tabs button{padding:4px 14px;border-radius:999px;font-weight:700;background:var(--soft)}
+.tabs button[aria-pressed=true]{background:var(--ink);color:#fff}
+#list{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,390px),1fr));gap:4px 28px}
+.row{display:grid;grid-template-columns:104px minmax(0,1fr) auto;gap:12px;align-items:center;padding:8px 0;border-bottom:1px solid #ddd6ee}
+.row .th{padding:0;height:59px;border-radius:6px;background:var(--lilac) center/cover;display:grid;place-items:center;font-size:13px;font-weight:800}
+.row b{display:block;font-weight:800;line-height:1.25}
+.row span{font-size:14px;display:block;line-height:1.35}
+.row .nm{padding:0;text-align:start;min-height:0}
+.row .bt{display:flex;gap:4px}
+.row .bt button{border-radius:999px;padding:4px 12px;font-size:14px;font-weight:800;background:var(--soft)}
+.row .bt [aria-pressed=true]{background:var(--coral)}
+.row.out{opacity:.5}.row.out .bt .x{background:var(--ink);color:#fff}
+.add{background:var(--soft)}
+.add .w{padding-block:32px 48px}
+.add h2{font-size:26px;margin-bottom:6px}.add p{margin:0 0 14px}
+.add form{display:grid;grid-template-columns:2fr 1fr 1fr auto;gap:8px}
+#say{min-height:1.5em;font-weight:700}
+
+/* play */
+#play{min-height:100vh;min-height:100dvh;display:flex;flex-direction:column}
+.bar{background:var(--ink);color:#fff;display:flex;align-items:center;gap:6px 16px;padding:6px 20px;flex-wrap:wrap}
+.bar h2{font-size:24px}.bar .n{font-weight:700;font-variant-numeric:tabular-nums}
+.bar .r{margin-left:auto;display:flex;gap:4px;flex-wrap:wrap}
+.bar button{color:#fff;font-weight:700;padding:4px 12px;border-radius:999px}
+.bar button[aria-pressed=true]{background:#3b314b}
+.bar :focus-visible{outline-color:#fff}
+.prog{height:6px;background:#3b314b}.prog i{display:block;height:100%;background:var(--coral);transition:width .3s}
+.duel{flex:1;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+.side{padding:28px clamp(14px,2.6vw,44px);display:flex;flex-direction:column;justify-content:center;gap:16px;transition:opacity .25s,filter .25s}
+#s0{background:var(--coral)}#s1{background:var(--lilac)}
+.side.lose{opacity:.25;filter:grayscale(1)}
+.scr{aspect-ratio:16/9;background:#000;position:relative;border-radius:8px;overflow:hidden}
+.scr iframe,.scr>div{position:absolute;inset:0;width:100%;height:100%;border:0}
+.scr.ig{aspect-ratio:auto;height:min(58vh,560px);background:#fff;overflow:hidden}
+.scr.ig iframe{position:absolute;inset:0 auto auto 50%;width:400px;height:560px;transform:translateX(-50%) scale(var(--z,1));transform-origin:top center}
+.fb{display:grid;place-items:center;background:#000 center/cover}
+.fb a{background:var(--ink);color:#fff;padding:12px 22px;border-radius:999px;font-weight:800;text-decoration:none}
+.side h3{font-size:clamp(26px,3.4vw,50px)}
+.side .m{margin:4px 0 0;font-size:17px;font-weight:700}
+.hint{margin:6px 0 0;font-size:15px;font-weight:700;background:#fff;border-radius:8px;padding:6px 12px;display:inline-block}
+.takes{display:flex;flex-wrap:wrap;gap:6px}
+.takes button{border:2px solid var(--ink);border-radius:999px;padding:2px 14px;font-size:14px;font-weight:700}
+.takes [aria-pressed=true]{background:var(--ink);color:#fff}
+.pick{background:var(--ink);color:#fff;border-radius:12px;font:400 26px/1.2 var(--d);padding:16px;width:100%}
+.pick:hover{background:#3b314b}
+.vote{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.vote button{background:#fff;border-radius:12px;font-weight:800;padding:12px;font-size:17px}
+.vote [aria-pressed=true]{background:var(--ink);color:#fff}
+#split{background:#fff;padding:14px 20px;display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center;justify-content:center;font-weight:800;font-size:18px}
+
+/* end */
+#end .win{background:var(--coral)}
+#end .win .w{padding-block:44px;display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:36px;align-items:center}
+#end h1{font-size:clamp(38px,5vw,68px)}
+#end .win p{font-size:18px;font-weight:700;margin:6px 0 20px}
+.rank{background:var(--lilac)}.rank .w{padding-block:36px 64px}
+.rank h2{font-size:26px;margin:22px 0 8px}.rank h2:first-child{margin-top:0}
+.rank ol{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,270px),1fr));gap:12px}
+.rank li button{width:100%;padding:0;text-align:start;font-weight:800;line-height:1.3}
+.rank li i{display:block;aspect-ratio:16/9;border-radius:8px;background:#0002 center/cover;margin-bottom:6px}
+dialog{border:0;padding:0;background:var(--ink);color:#fff;width:min(900px,94vw);border-radius:12px}
+dialog::backdrop{background:#000b}
+dialog .h{display:flex;align-items:center;gap:12px;padding:6px 8px 6px 18px}dialog .h b{flex:1}dialog .h button{color:#fff;padding:4px 14px;font-weight:800}
+dialog .scr{border-radius:0}
+@media(max-width:760px),(max-width:1100px) and (orientation:portrait){
+.hero{grid-template-columns:minmax(0,1fr);min-height:0}.hero>.t{padding:32px 20px}
+#mosaic{grid-template-rows:repeat(2,96px)}#mosaic div:nth-child(n+7){display:none}
+.add form{grid-template-columns:minmax(0,1fr)}
+.row{grid-template-columns:84px minmax(0,1fr) auto;gap:10px}.row .th{height:48px}.row .bt{flex-direction:column}.row .bt button{min-height:34px}
+.duel{grid-template-columns:minmax(0,1fr)}.side{padding:10px 14px;gap:7px;justify-content:start}
+.side h3{font-size:22px}.side .m{font-size:14px;margin:0}.pick{padding:9px;font-size:20px}.vote button{padding:7px}
+.scr{max-height:29vh;max-height:29dvh;width:100%}.scr.ig{height:32vh;max-height:32vh}.takes{flex-wrap:nowrap;overflow-x:auto}.takes button{flex:none;min-height:34px}
+.bar{padding:4px 14px}.bar h2{font-size:19px}.bar button{padding:2px 9px;font-size:14px}
+#end .win .w{grid-template-columns:minmax(0,1fr);padding-block:24px}}
+</style></head><body>
+
+<main id="setup">
+ <section id="tip" hidden><div class="w"><b>이 파일 말고 같은 폴더의 ‘월드컵 열기’를 더블클릭하면 영상이 화면 안에서 재생돼요. 없다면 터미널에 아래 한 줄을 붙여넣어도 돼요.</b><code id="cmd"></code><button id="cp">명령어 복사</button></div></section>
+ <section class="hero"><div class="t">
+  <h1>태린쌤 안무<br>이상형 월드컵</h1>
+  <p id="sum"></p>
+  <div class="go"><button class="dark" id="start">시작하기</button><button class="line" id="resume" hidden>이어서 하기</button><button class="line" id="share" hidden>이 설정으로 링크 보내기</button></div>
+  <div id="say" role="status"></div>
+ </div><div id="mosaic" aria-label="이번 출전곡 미리보기"></div></section>
+
+ <section class="set"><div class="w">
+  <div><h2>몇 강으로 할까요?</h2><div class="seg" id="size"></div><small id="sizeNote"></small></div>
+  <div><h2>어떤 곡부터 채울까요?</h2><div class="seg" id="order"></div><small>고정한 곡은 무조건 들어가요. 인스타에서만 재생되는 곡은 고정했을 때만 나와요.</small></div>
+  <div><h2>언제 안무를 넣을까요?</h2><div class="seg" id="years"></div><small>영상이 올라온 해 기준이에요.</small></div>
+  <div><h2>둘이 어떻게 고를까요?</h2><div class="seg" id="mode"></div><div class="names" id="names" hidden><input type="text" id="n0" aria-label="첫 번째 사람 이름" maxlength="10"><input type="text" id="n1" aria-label="두 번째 사람 이름" maxlength="10"></div><small id="modeNote"></small></div>
+ </div></section>
+
+ <section class="pool w">
+  <div class="top"><h2>안무 목록</h2><input type="search" id="q" placeholder="노래나 가수 검색" aria-label="노래나 가수 검색"></div>
+  <div class="tabs" id="tabs"></div>
+  <div id="list"></div>
+ </section>
+
+ <section class="add"><div class="w"><h2>빠진 안무 직접 올리기</h2><p>유튜브와 인스타 링크 모두 돼요. 음원이 걸린 릴스는 화면 안에서 재생이 막혀 있으면 ‘Instagram에서 보기’로 넘어가요. 올린 안무는 자동으로 고정돼요.</p>
+  <form id="addf"><input type="url" id="au" placeholder="유튜브 또는 인스타 링크" aria-label="영상 링크" required><input type="text" id="as" placeholder="노래 제목" aria-label="노래 제목" required><input type="text" id="aa" placeholder="가수" aria-label="가수"><button class="dark">올리기</button></form></div></section>
+</main>
+
+<main id="play" hidden>
+ <div class="bar"><h2 id="rl"></h2><span class="n" id="rn"></span><div class="r"><button id="auto">자동 재생</button><button id="undo">되돌리기</button><button id="quit">나가기</button></div></div>
+ <div class="prog"><i id="pg"></i></div>
+ <div id="split" hidden></div>
+ <div class="duel">
+  <section class="side" id="s0"><div class="scr" id="v0"></div><div class="i"></div><div class="a"></div></section>
+  <section class="side" id="s1"><div class="scr" id="v1"></div><div class="i"></div><div class="a"></div></section>
+ </div>
+</main>
+
+<main id="end" hidden><section class="win"><div class="w"><div class="scr" id="wv"></div><div><h1 id="wt"></h1><p id="wm"></p><div class="go"><button class="line" id="copy">결과 복사</button><button class="line" id="again">같은 곡으로 다시</button><button class="line" id="home">처음으로</button></div><div id="wsay" role="status"></div></div></div></section><section class="rank"><div class="w" id="rk"></div></section></main>
+
+<dialog id="dlg"><div class="h"><b id="dt"></b><button id="dx">닫기</button></div><div class="scr" id="dv"></div></dialog>
+
+<script id="data" type="application/json">[["unk_V3_pRhwHPBA","","곡명 미표기 (19.08)",[["V3_pRhwHPBA",389,91,"2019-08-22"]]],["unk_KY9-mkMdQVI","","곡명 미표기 (19.09)",[["KY9-mkMdQVI",238,59,"2019-09-26"]]],["unk_8V3dtbfXxRo","","곡명 미표기 (19.10)",[["8V3dtbfXxRo",381,102,"2019-10-01"]]],["twerk","City Girls","Twerk",[["FP3xer459ng",257,152,"2019-10-29"]]],["toxic","Britney Spears","Toxic",[["yQiploheqjI",434,238,"2019-12-02"],["TGD-HIWWn68",453,66,"2021-07-02"]]],["unk_-Li8CRgAFN4","","곡명 미표기 (19.12)",[["-Li8CRgAFN4",515,130,"2019-12-10"]]],["fever@","","Fever",[["cfRxticMR9k",497,79,"2020-01-20"]]],["cani","Kiana Ledé","Can I",[["BgDlaJJiXok",399,148,"2020-03-05"],["SttlGQaF_J8",483,95,"2021-03-23"]]],["react","The Pussycat Dolls","React",[["eTU81AgQiDI",255,151,"2020-04-10"],["_fXTdOlAtLI",538,267,"2021-05-21"]]],["unk_EFCttPbeS6g","","곡명 미표기 (20.04)",[["EFCttPbeS6g",208,61,"2020-04-10"]]],["2on","Tinashe","2 On",[["tYESU2aobTE",235,151,"2020-04-21"]]],["pookie","Aya Nakamura","Pookie",[["auf4vmM--DE",239,45,"2020-05-14"],["1_K7tMI9yVw",889,72,"2021-06-19"]]],["thatswhyiloveyou","SiR","That's Why I Love You",[["d2IVQXrkSdg",229,77,"2020-05-18"],["R2PztK70S6Q",573,149,"2021-06-02"]]],["partition","Beyoncé","Partition",[["NsXtpB0DOac",188,121,"2020-05-18"]]],["indigo","NIKI","Indigo",[["ZNnOgEFIqC8",208,128,"2020-05-18"]]],["alibi","Eva","Alibi",[["U4IfjoMxmJs",225,64,"2020-05-18"]]],["whydontyouknow","청하","Why Don't You Know",[["0J4-S52oddA",145,72,"2020-06-07"]]],["onlywannagiveittoyou","Elle Varner","Only Wanna Give It To You",[["N5oI6UM3AXo",198,71,"2020-06-08"]]],["down","제시","Down",[["kEr5P05akW0",196,144,"2020-06-10"]]],["simmer","Mahalia","Simmer",[["V0D9SgMDv2I",139,100,"2020-06-10"]]],["bossbitch","Doja Cat","Boss Bitch",[["lp66aBUCJyU",383,92,"2020-06-19"]]],["killthislove","블랙핑크","Kill This Love",[["Ueyd2NyYfYg",261,120,"2020-06-29"]]],["yikes","Nicki Minaj","Yikes",[["MEXRwTZwr1k",179,76,"2020-07-04"]]],["plainjane","A$AP Ferg","Plain Jane",[["07dqAJgDuD4",216,46,"2020-07-05"]]],["unk_YpP84cY1vhM","","곡명 미표기 (20.07)",[["YpP84cY1vhM",384,48,"2020-07-07"]]],["우아해","이바다","우아해(Woo ah)",[["TZ_kkff49Bs",190,128,"2020-07-07"]]],["throwafit","Tinashe","Throw a fit",[["rFBIDca9P0s",113,130,"2020-07-11"],["ig:DIaZd0OvUKm",0,0,"2025-04-14",2]]],["sober","Selena Gomez","Sober",[["Gxifztqm0ls",321,61,"2020-07-13"]]],["confidence","Maleek Berry & RAYE","Confidence",[["BlQcljuA3_o",197,105,"2020-07-16"]]],["savage@MeganTheeStallion","Megan Thee Stallion","Savage Remix",[["HqPXf8t0FS0",188,94,"2020-07-27"],["vXAHQjDYPpo",224,89,"2020-10-07"]]],["letmeblowyamind","Eve & Gwen Stefani","Let me blow ya mind",[["dZZjxkdDcDw",211,59,"2020-08-08"]]],["play@청하","청하","PLAY",[["AibJN46_hWw",296,110,"2020-08-15"],["q-TUokHm7nA",323,61,"2021-08-11"]]],["bigdusty","Joey Bada$$","Big Dusty",[["8ozm0fXxv2g",214,47,"2020-08-20"]]],["boyfriend@Mabel","Mabel","Boyfriend",[["-S1PJo0qpEk",206,135,"2020-08-21"]]],["roxanne","Arizona Zervas","Roxanne",[["TeVnUMJS7K4",203,91,"2020-08-25"]]],["iknow","MBA","I know",[["YoAz0vRAFhM",216,113,"2020-08-28"]]],["drunkinlove","Beyoncé","Drunk in Love",[["Tt5-vAiSTG8",239,130,"2020-09-02"]]],["ohio","크러쉬","OHIO",[["wBhqjcE1-TU",392,139,"2020-09-10"]]],["아름다운밤이야","비스트","아름다운 밤이야(Beautiful Night)",[["qswcBsXzTLw",167,122,"2020-09-22"]]],["lovesickgirls","블랙핑크","Lovesick Girls",[["BtDvZ9YUcUU",341,255,"2020-10-16"],["OTZy1eBwYCc",795,200,"2021-04-16"]]],["보름달","선미","보름달(Full Moon)",[["Prq3w0CFeYI",338,187,"2020-10-16"]]],["godisawoman","Ariana Grande","God Is A Woman",[["DERaE5W9e_0",320,435,"2020-10-17"]]],["stretchyouout","Summer Walker","Stretch You Out",[["NhlodplubdY",272,207,"2020-10-23"]]],["cono","PURI","CONO",[["MPbT3yeMnz8",345,237,"2020-11-02"]]],["senorita","(여자)아이들","Senorita",[["y4HrijNI2zg",312,237,"2020-11-14"]]],["풀어","딘","풀어(Pour Up)",[["CN53rxphGYU",279,166,"2020-11-18"]]],["+ha+","CL","+HWA+",[["0QRFDg9tU5E",379,170,"2020-11-20"]]],["rainonme","Lady Gaga, Ariana Grande","Rain On Me",[["gkMGZL8SBg4",393,72,"2020-11-23"]]],["prettysavage","블랙핑크","Pretty Savage",[["G2GwTIzurlY",1018,240,"2020-12-01"]]],["야몽음인","이바다","야몽음인(Night Dream)(DEMO ver)",[["p2wfaOBHI8A",742,296,"2020-12-05"]]],["+5star+","CL","+5 Star+",[["G6Q402kCaZE",486,90,"2021-01-04"],["qIbKaAyG7sc",242,159,"2021-10-20"]]],["hush","미쓰에이","Hush",[["YtgE7iLmpMU",795,104,"2021-01-21"],["1hG4AuU9yJA",1139,198,"2021-05-17"],["ig:DTUxVjLiRr8",0,0,"2026-01-10",0]]],["monopoly","Ariana Grande","Monopoly",[["cdJVOf_2BfE",442,134,"2021-01-26"]]],["dreamofyou","청하","Dream Of You (with R3HAB)",[["1Sbwv0Trkv8",780,227,"2021-02-03"]]],["monster","Shawn Mendes, Justin Bieber","Monster",[["yQ0hzlgL1JA",679,148,"2021-02-08"]]],["moonloopz","MazeOne!","Moonloopz",[["vc6Uu_OELKY",659,128,"2021-02-13"]]],["tiptoe@크러쉬","크러쉬","Tip Toe",[["gwFFov7h0b0",788,223,"2021-02-17"]]],["stackitup","Liam Payne","Stack It Up",[["EchVsAEMlmo",686,44,"2021-02-25"]]],["tiptoe@JasonDerulo","Jason Derulo","Tip Toe",[["cKFH9pIp10w",637,111,"2021-03-05"]]],["적외선카메라","원슈타인","적외선 카메라",[["opitiJaAGhI",1167,113,"2021-03-11"]]],["citygirls","Chris Brown & Young Thug","City Girls",[["9SS0_WAtX34",567,117,"2021-03-16"]]],["한","(여자)아이들","한",[["biBBJ8Amel0",367,82,"2021-03-26"]]],["whattypeofx","제시","어떤X",[["V0uV25K0j-E",608,66,"2021-03-30"],["oI1jwNJST-s",685,67,"2021-07-05"],["dXTmc6nTjdo",266,74,"2022-01-18"]]],["tomboy","Destiny Rogers","Tomboy",[["ylF1fIqub1Q",621,112,"2021-04-02"]]],["positions","Ariana Grande","Positions",[["R17S8uay8KA",1986,153,"2021-04-07"],["6i2E-M3uEnM",802,53,"2021-07-19"],["FRgBWAkIm7g",1785,37,"2022-07-13"]]],["fairplay","Kiana Ledé","Fairplay",[["xNIE8A_kjW0",517,137,"2021-04-09"],["XFE6auFrtp0",390,66,"2022-10-12"]]],["ontheground","로제","On The Ground",[["0ko343dVYug",372,51,"2021-04-10"],["pOyaSr-spMU",797,33,"2022-04-11"]]],["partyfavors","Tinashe","Party Favors",[["0SRVzr0E8Q4",346,173,"2021-04-14"]]],["melanin","R.A.E","Melanin",[["6ssSYHYWYjk",505,44,"2021-04-17"]]],["babyluv","Groove Theory","Baby Luv",[["YgnKvGmSp5I",552,91,"2021-04-21"]]],["peaches","Justin Bieber","Peaches",[["wNyrdzCZqUw",1913,53,"2021-04-23"]]],["girlsneedlove","Summer Walker","Girls Need Love",[["YH6TpF0NbO0",436,257,"2021-04-24"]]],["롤린","브레이브걸스","롤린",[["aYwgXdJTaAI",501,90,"2021-04-27"]]],["iloveyou","2NE1","I Love You",[["D_JMdWIyt9c",601,99,"2021-05-05"],["ElI_5ers30w",504,101,"2022-03-22"]]],["kissmemore","Doja Cat","Kiss Me More",[["TkT-mN4qBmc",1806,118,"2021-05-07"],["deWV-fjEk60",452,46,"2021-07-26"]]],["asap","스테이씨","ASAP",[["IZp76dofKms",522,55,"2021-05-08"]]],["pleaseme","Cardi B & Bruno Mars","Please Me",[["vsEc0MhIs_Q",831,65,"2021-05-14"],["90cxXJpDCaw",995,38,"2023-11-17"]]],["motivation","Normani","Motivation",[["cdmpa0VvGSQ",579,181,"2021-05-19"]]],["bunxup","DeeWunn","Bunx Up",[["Oi7lGYPB8KU",384,124,"2021-05-24"]]],["howyoulikethat","블랙핑크","How You Like That",[["vSlLhAsQfwY",876,154,"2021-05-26"],["DJa-iVuPZGw",453,151,"2022-07-29"]]],["dundundance","오마이걸","Dun Dun Dance",[["0hwQxdXyEFM",367,57,"2021-05-28"]]],["melikeyuh","박재범","Me Like Yuh",[["10fXBiKQg_A",44197,205,"2021-06-04"]]],["nextlevel","에스파","Next Level",[["-IhRro3tlOc",741,156,"2021-06-07"],["z0VTkDMIQWc",421,52,"2021-06-11"],["09bX2CqiSNI",642,100,"2022-06-11"]]],["staytonight","청하","Stay Tonight",[["L2XGncs-84w",836,140,"2021-06-09"]]],["better","보아","Better",[["a1GSV8kQqkE",944,220,"2021-06-16"],["N64byT72Omc",318,50,"2021-06-22"],["qRz_xkSh0is",448,262,"2024-02-20"],["ig:DRoaO_3CS-u",0,0,"2025-11-29",2],["3Ht0qZqH9ck",633,69,"2025-12-05"]]],["omg","Camila Cabello","OMG",[["47_uvGBvG_k",366,133,"2021-06-25"]]],["bambi","백현","밤비 (Bambi)",[["PrShLbyelv0",766,147,"2021-06-26"],["6A6BDNX5CY4",397,100,"2021-08-12"]]],["daisy","Ashnikko","Daisy",[["h5grX-8tPcQ",584,80,"2021-07-09"]]],["치맛바람","브레이브걸스","치맛바람",[["rpty175zcaU",340,55,"2021-07-10"]]],["뱅","애프터스쿨","뱅",[["6In0-Q8OcUE",3456,40,"2021-07-12"]]],["streets","Doja Cat","Streets (Silhouette Remix)",[["mAlA31y5LIg",427,285,"2021-07-14"],["7AUzJ-6dXzI",407,52,"2022-01-31"],["ig:Dfy8nbft-r5",4939,0,"2026-11-16",0],["ig:Df3fgSfpCWy",3195,0,"2026-11-18",0],["ig:Df_cN_yNTIz",3656,0,"2026-11-21",0],["ig:DgFp2WGt0JJ",3402,0,"2026-11-23",0],["ig:DgcyxzBN1Rc",7818,0,"2026-12-02",0],["-VfWYy8Dslk",221,31,"2026-12-05"],["ig:DgpaHadt7d2",5314,0,"2026-12-07",0]]],["alcoholfree","트와이스","Alcohol-Free",[["zgs8QnoC0uQ",220,67,"2021-07-16"]]],["migente","Beyoncé","Mi Gente (Homecoming Live)",[["i_I2fxrOdW8",405,158,"2021-07-23"]]],["shotclock","Ella Mai","Shot Clock",[["B4spHDd69Pc",391,134,"2021-07-28"]]],["달리","효린","달리",[["Ds37yF2W5U0",1001,139,"2021-07-29"],["lZ3nVo4Pckk",984,38,"2022-08-31"]]],["yacht","박재범","Yacht",[["lFt-7ZaMkPE",487,184,"2021-08-08"],["59tCLDcAZKA",624,39,"2021-09-16"]]],["pouch","bbno$ & Y2K","Pouch",[["LK36hU46oQc",257,88,"2021-08-09"],["YFKGDqqz4tw",417,34,"2022-02-04"]]],["dolls","나인뮤지스","Dolls (돌스)",[["Rm4JAHtJquU",214,66,"2021-08-14"]]],["woman","Doja Cat","Woman",[["3Foll_P-PfU",808,96,"2021-08-23"],["-CV4HFi2PYk",425,38,"2022-08-21"]]],["네잘못이야","유겸","네 잘못이야",[["90xrwzliES0",279,139,"2021-08-25"],["DS3jDUJcqGQ",1042,36,"2023-07-08"]]],["sobeautiful","DPR IAN","So Beautiful",[["R3o9LgFqU4E",307,139,"2021-08-27"],["AH6eIBVejzE",328,208,"2021-09-14"]]],["freak","Victoria Monét","Freak",[["BoxCDwXsbTw",463,108,"2021-08-29"]]],["youcantsitwithus","선미","You can't sit with us",[["kVHnskNJuBs",295,62,"2021-08-30"]]],["인생은나쁜x","비비","인생은 나쁜X",[["gNAR-TMbASA",587,96,"2021-09-01"],["kNM2fkNzfKw",350,36,"2022-10-01"]]],["queendom","레드벨벳","Queendom",[["Fc8FkkIvbfc",281,44,"2021-09-04"]]],["dont","Sevyn Streeter","Don't",[["39o79ujSjJc",210,76,"2021-09-09"]]],["spicy","CL","Spicy",[["Rk7uWjA10Ag",675,187,"2021-09-10"],["-xHDCKDnSSs",294,51,"2021-09-11"]]],["휘파람","블랙핑크","휘파람",[["kjzLXk0cTF4",960,88,"2021-09-12"]]],["색안경","스테이씨","색안경",[["XlN0mK82la0",340,47,"2021-09-23"]]],["baby","Thaddeus Dixon","Baby",[["9P5VphFHVUk",314,169,"2021-09-29"],["5qVxn8hwVh0",802,164,"2023-09-02"]]],["crybaby","Megan Thee Stallion","Cry Baby",[["BRS1B3MQKr0",342,76,"2021-09-30"]]],["money","리사","Money",[["2cTEOWsG3Nc",16577,65,"2021-10-02"],["VZNRouJn96s",938,62,"2022-01-14"],["_eL0a2DYaxs",1368,68,"2023-09-21"],["ig:DGiwja0Tlaf",0,0,"2025-02-26",0],["eykZoDKIjeA",273,101,"2025-03-07"]]],["pingpong","현아","Ping Pong",[["ylNLcNfz_3o",266,40,"2021-10-13"],["7IjELmrjf8w",601,49,"2021-11-13"]]],["lalisa","리사","LALISA",[["qq7awVTSVIM",216,59,"2021-10-16"]]],["comethru","Summer Walker","Come Thru",[["-NGuY5qzn8E",237,208,"2021-10-18"],["ZqW_BTApRXY",639,67,"2023-09-14"]]],["distraction","Kehlani","Distraction",[["tCmBAPbJ1_M",179,107,"2021-10-18"]]],["savage@에스파","에스파","Savage",[["zbcYmA7-er4",209,61,"2021-10-28"]]],["lovenwantiti","CKay","Love Nwantiti",[["PkB5Hog2_z4",424,118,"2021-11-03"],["kN-SeiJKRcw",536,114,"2023-12-10"],["ig:C0zNSA5v9YH",0,0,"2023-12-13",2]]],["bluemoon","효린","Blue Moon",[["6iWwIWKEQWs",1258,48,"2021-11-05"]]],["brestroom","Romain Jovion","Brest Room",[["80Ld4Lc0DCA",402,48,"2021-11-10"]]],["bodylanguage","Big Sean","Body Language",[["LF2BW78VJvY",328,55,"2021-11-11"]]],["coldblooded","제시","Cold Blooded",[["5jnIkoSqdxo",296,41,"2021-11-14"],["8pstT4fA0RQ",1030,41,"2021-12-01"],["YQH3wC9MRAk",418,145,"2022-02-08"]]],["사장님도박은재미로하셔야합니다","비비","사장님 도박은 재미로 하셔야 합니다",[["sFqKqWwXYko",384,38,"2021-11-19"]]],["bopdaddy","Falz","Bop Daddy",[["5WyB99DAf6E",272,28,"2021-11-21"]]],["scientist","트와이스","Scientist",[["jAiAwrQx5kI",260,43,"2021-11-29"]]],["wtfwheretheyfrom","Missy Elliott","WTF (Where They From)",[["5AFsIProLgE",1349,129,"2021-12-01"]]],["머리어깨무릎발","이하이","머리어깨무릎발",[["oN9XAs2sh6Q",1039,45,"2021-12-03"]]],["nobodyeles","Summer Walker","Nobody Else",[["0YDzJx67rPM",249,48,"2021-12-04"]]],["sg","DJ Snake","SG",[["s_ot_7xR0fw",717,70,"2021-12-06"]]],["wap","Cardi B","WAP",[["-NSvg981fNM",525,69,"2021-12-20"],["epSzMB3c3rI",768,68,"2023-03-17"]]],["up","Cardi B","Up",[["50rr9g28BUM",645,52,"2021-12-21"],["LmBU6kpy5Js",9144,49,"2023-06-05"]]],["회전목마","소코도모","회전목마",[["SczGPeBLZGI",743,38,"2021-12-23"]]],["solo","제니","Solo (Remix)",[["4cYEjn0eyWQ",860,70,"2021-12-25"],["-tcwD2vU6lU",506,38,"2022-09-01"]]],["killingme","청하","Killing Me",[["Yr8QbTlFgt0",190,43,"2021-12-26"]]],["alliwantforchristmaspt2","Carvell","All I want for Christmas Pt.2",[["wmGHcy2isqI",911,34,"2021-12-30"],["g8F7CYY914o",406,88,"2024-01-19"]]],["superlove","Tinashe","Superlove",[["Iu1up_xK4rk",389,148,"2022-01-01"]]],["낮밤","이영지","낮밤",[["LWKz17X7flc",760,65,"2022-01-04"],["45fVBuD0SC0",1004,74,"2022-08-24"],["ig:DT4zc1eieyy",0,0,"2026-01-24",0]]],["thankunext","Ariana Grande","thank u, next",[["luwpPOX5g9c",637,51,"2022-01-11"]]],["stepback","GOT the beat","Step Back",[["--2TJiidBcQ",246,44,"2022-01-18"]]],["industrybaby","Lil Nas X & Jack Harlow","Industry Baby",[["jxEE9y7MaHw",1593,40,"2022-01-19"]]],["10minutes","이효리","10 Minutes",[["H_LXROOB1HY",5746,59,"2022-01-24"],["5NBGcgIrT8c",9596,60,"2022-02-26"]]],["edamame","bbno$","Edamame",[["6TTTYZb4UIU",778,95,"2022-02-03"]]],["water@Kehlani","Kehlani","Water",[["_9BUUzRzQfs",575,40,"2022-02-06"],["36Qk9izdIEY",763,39,"2023-05-04"]]],["layinlow","효린","Layin' Low",[["Lx_RpQCYRRw",1073,196,"2022-02-17"]]],["rotate","Becky G","Rotate",[["CSGJyeVRXtw",1095,36,"2022-02-22"]]],["nonstop","Drake","Nonstop",[["-pWBA1T-uXY",12559,34,"2022-02-24"]]],["mvsk","Kep1er","MVSK",[["61BwA5hH8KM",298,109,"2022-02-27"]]],["secret","Ann Marie","Secret",[["SCDJDh91U_4",589,39,"2022-03-24"]]],["fever@박진영","박진영","Fever",[["-OHwPcXQvbY",591,52,"2022-03-26"]]],["꼬리","선미","꼬리",[["20o5TSFjlcA",464,103,"2022-03-28"]]],["eatyouup","보아","Eat You Up",[["s82BOux76-M",405,41,"2022-04-01"]]],["loverlikeme","CL","Lover Like Me",[["3ZzCF2akSa4",363,48,"2022-04-06"],["XEQznWKHI04",697,50,"2022-09-25"]]],["chuck","CL","Chuck",[["ID7gfdlYeOU",866,47,"2022-04-18"],["Ga2aug2MMCc",412,215,"2023-11-25"]]],["톰보이","(여자)아이들","톰보이",[["ceNpbZCEVU4",172,72,"2022-04-21"],["FCpyGfjX91g",172,71,"2022-05-14"],["EsStffZVxLs",879,111,"2022-06-23"]]],["glassy","조유리","Glassy",[["CPpMzdt9XZY",348,78,"2022-04-28"]]],["naturally","Tinashe","Naturally",[["xWT2ffLMprs",196,96,"2022-05-02"]]],["x","Tinashe","X",[["b-KiyhkY0mQ",466,37,"2022-05-03"]]],["essence","Wizkid","Essence",[["btmfTFRdyPU",189,49,"2022-05-04"]]],["mybag","(여자)아이들","My Bag",[["zD7no83slek",994,34,"2022-05-06"],["vy2YQc7Tah4",1129,32,"2023-02-17"]]],["jealousy","FKA twigs","Jealousy",[["WwqIXkz6HZ4",331,45,"2022-05-11"]]],["ifyouloveme","NS윤지","If you love me",[["mQd1CV_Oi0g",500,44,"2022-05-17"],["SZjOFGkMaZE",549,44,"2023-03-29"]]],["sohot","블랙핑크","So Hot (THE BLACK LABEL Remix)",[["yyB1-F_JRuI",1605,65,"2022-05-19"]]],["paradise","MBA","Paradise",[["cHgfD_1gJhA",483,89,"2022-05-21"]]],["attention@OmahLayJustinBieber","Omah Lay & Justin Bieber","Attention",[["tUmUJMAvOEs",328,62,"2022-06-20"],["uPkjubTTS-M",447,170,"2024-11-15"],["Y0liyl8pRNE",391,62,"2024-11-22"]]],["nolie","Sean Paul","No Lie",[["Qhq-HHnqBlI",421,46,"2022-06-26"]]],["backup","Leaph","Back Up",[["OoYmjfZSrKA",1245,46,"2022-07-15"]]],["everything","Way Ched","EVERYTHING",[["Lxx2uJgeViY",826,131,"2022-07-18"]]],["fmu","Kehlani","F&MU",[["Jx8iBe4t0JE",454,50,"2022-07-25"]]],["jgl","IAMDDB","JGL",[["iZpNvu_8aLc",339,56,"2022-08-02"],["Xe34AXL8ZGY",644,201,"2024-09-12"]]],["staythisway","프로미스나인","Stay This Way",[["jgCf1zR31jQ",233,41,"2022-08-06"]]],["sparkling","청하","Sparkling",[["MpAFW4o3gSg",135,119,"2022-08-11"]]],["btbt","B.I X Soulja Boy","BTBT",[["4is6M1N5JaM",581,35,"2022-08-15"]]],["도깨비불","에스파","도깨비불",[["Id9qVX1Pjzg",465,76,"2022-08-17"]]],["attention@뉴진스","뉴진스","Attention",[["u9NCAYcdMgU",311,55,"2022-08-27"]]],["열이올라요","선미","열이올라요",[["Smlk40C-B1s",257,129,"2022-08-29"]]],["callmeeveryday","Chris Brown","Call Me Every Day",[["FB_abLcGoLU",369,48,"2022-09-06"],["CaLk-wVKtcQ",348,202,"2024-06-04"]]],["fallinginlove","2NE1","Falling In Love",[["VyykNMwAylM",392,99,"2022-09-09"]]],["hypeboy","뉴진스","Hype Boy",[["4U98KfRzrbc",282,51,"2022-09-11"],["XoGcoLEN4wg",904,131,"2022-12-30"]]],["pinkvenom","블랙핑크","Pink Venom",[["VWjmMW_IadA",399,135,"2022-09-15"],["aP0levmgLyE",267,78,"2022-09-28"],["9UVRprwhABI",1281,53,"2022-10-18"]]],["afterlike","아이브","After Like",[["9Gh--rwV7z4",249,41,"2022-09-22"]]],["asslikethat","Victoria Monét","Ass Like That",[["Q08Y62caVY0",344,106,"2022-10-03"],["ABlKmiM04bg",457,122,"2024-07-16"]]],["talkthattalk","트와이스","Talk that Talk",[["Fwm56iVE46s",188,45,"2022-10-06"]]],["purehoney","Beyoncé","Pure Honey",[["khZ0Ol_vvh4",381,75,"2022-10-08"]]],["shutdown","블랙핑크","Shut Down",[["xMU4YRg_ers",238,118,"2022-10-14"],["9kWBnIE436w",718,65,"2023-04-28"]]],["dice","엔믹스","DICE",[["f_l05Z_cHD4",318,50,"2022-10-20"]]],["law","윤미래 & 비비","LAW",[["Bogc5rx6kOY",258,43,"2022-10-24"]]],["typagirl","블랙핑크","Typa Girl",[["MNKsitTpino",913,71,"2022-10-28"],["v6ZseBCSbJk",1504,108,"2023-07-03"]]],["28reasons","슬기","28 reasons",[["1oWvo3g2xDY",231,49,"2022-10-31"]]],["urbestfriend","Kiana Ledé & Kehlani","Ur Best Friend",[["osMZ_fvzGIY",480,56,"2022-11-02"]]],["팔각정","비","팔각정",[["6bG53ixkpUQ",640,93,"2022-11-04"]]],["nxde","(여자)아이들","Nxde",[["FZ85isbOkRk",327,76,"2022-11-12"]]],["antifragile","르세라핌","Antifragile",[["oHMnYYhfreQ",255,55,"2022-11-15"]]],["automaticremix","","Automatic Remix",[["rLzUWYwcbMQ",539,132,"2022-11-18"],["V7YKLqA40wo",899,90,"2023-04-17"]]],["impurities","르세라핌","Impurities",[["iCdtGp0Tdx0",364,44,"2022-11-20"]]],["honest@JustinBieber","Justin Bieber","Honest",[["a2_hIOXhTdQ",505,55,"2022-11-22"]]],["onlyone","보아","Only One",[["r0K8qmZXB-c",1745,141,"2022-12-10"],["kAsPlpyM7Qs",3378,54,"2023-01-03"]]],["unholy","Sam Smith","Unholy",[["s-MjrfZJDJg",638,122,"2022-12-13"]]],["generation","tripleS","Generation",[["zQNLztg6evg",334,73,"2022-12-15"]]],["blade","비비","Blade",[["Odvrjcz6N6A",523,202,"2022-12-19"]]],["baad","SAAY","BAAD",[["aQ9Z_ucrDqE",348,70,"2022-12-22"],["900XMLJWG-Y",174,238,"2024-12-18"]]],["birthday","레드벨벳","Birthday",[["ZXR4SkEmuLc",326,47,"2022-12-24"]]],["beautifulchristmas","레드벨벳&에스파","Beautiful Christmas",[["p0qJ1deJQj4",301,35,"2022-12-28"]]],["white","핑클","White",[["-3hXULr4tC0",2443,48,"2023-01-01"],["mMpYKlesK5w",959,126,"2023-01-06"]]],["whenimove","카라","When I Move",[["OhD7SYKT1vk",360,43,"2023-01-09"]]],["ditto","뉴진스","Ditto",[["PXj_igJYDDk",992,56,"2023-01-26"],["Wz_FkOkxmfg",460,70,"2023-01-29"],["4pc8H7__gDE",477,69,"2023-02-02"]]],["already","Beyoncé, Shatta Wale & Major Lazer","Already",[["z5GfyYRlry4",594,90,"2023-01-31"],["V7ambLh8Vg0",206,162,"2025-01-13"],["ig:DJg52I4TME_",0,0,"2025-05-11",0],["ig:DKRXrAjP7G6",0,0,"2025-05-30",1],["mbhPWGT9mXQ",193,67,"2025-06-13"],["NKCjtNnbxag",96,68,"2026-02-14"],["ig:DVDpwAXiei5",1337,0,"2026-02-22",1]]],["crazyoveryou","블랙핑크","Crazy over you",[["oW6fc8ulu-c",838,112,"2023-02-05"]]],["캔디","NCT DREAM","캔디",[["rLRHZJn98uw",414,81,"2023-02-09"]]],["selfishlove","DJ Snake & Selena Gomez","Selfish Love",[["czoEz1pyZhQ",415,118,"2023-02-27"]]],["honest@KianaLedé","Kiana Ledé","Honest",[["DqyV0qZpCoc",588,56,"2023-03-02"],["XP7o4cOKoQ4",221,312,"2024-09-30"]]],["cookie","뉴진스","Cookie",[["1o1PyOUw0DM",927,83,"2023-03-04"]]],["stamponit","GOT the beat","Stamp on it",[["YDmioCmUWrk",328,36,"2023-03-07"]]],["talk2menice","SAAY","Talk 2 me nice",[["sJrYP8NAzS0",623,109,"2023-03-10"],["eGtc54cwR2k",477,181,"2023-12-20"],["ukyoaikw_sQ",229,76,"2025-11-05"]]],["여기저기","수민&슬롬","여기저기",[["3MYheTAY-pE",545,48,"2023-03-22"]]],["imnotcool","현아","I'm not cool",[["7HzQ85ljHEQ",990,92,"2023-04-02"]]],["bomba","카이","BOMBA",[["9tv3zpjPuns",729,42,"2023-04-25"]]],["tieacherry","CL","Tie a Cherry",[["cCZwdWVpcI0",11919,50,"2023-05-01"]]],["behonest","Jorja Smith","Be Honest",[["uZxvyuBZN9Q",1533,45,"2023-05-09"]]],["buttons","The Pussycat Dolls","Buttons (Showmusik TikTok Remix)",[["AnNDj1B1Br8",2600,107,"2023-05-12"]]],["hiphophooray","Naughty By Nature","Hip Hop Hooray",[["II2NHjmScuM",670,65,"2023-05-16"]]],["shoong","태양","슝! (Shoong!)",[["TY4yMVNWHJ4",941,111,"2023-05-24"],["ig:CtMmSM_vSg-",0,0,"2023-06-07",0],["u5sI07uPrHY",1190,34,"2024-11-29"],["Vtq4_ymsZAE",926,116,"2024-12-05"]]],["lovemelikethis","엔믹스","Love Me Like This",[["6dIXdEJ8BuQ",1218,90,"2023-05-30"]]],["shirt","SZA","Shirt",[["w0KypT9MZ8U",768,109,"2023-06-02"],["ig:DDOSAjDvy4P",0,0,"2024-12-06",2],["rUgA3zKX3gM",243,118,"2024-12-29"]]],["iam","아이브","I AM",[["nLTej19J4qM",1466,40,"2023-06-03"]]],["mamacita","Black Eyed Peas, Ozuna & J. Rey Soul","Mamacita",[["8i8hIZ2H0Sg",1051,125,"2023-06-29"]]],["candy","박재범","Candy",[["aBONhdHPUH4",1409,47,"2023-07-14"]]],["unforgiven","르세라핌","Unforgiven",[["J13NszjoZ_s",675,94,"2023-07-18"],["lBj93Nu40jM",458,125,"2024-01-21"]]],["2ne1mashup","베이비몬스터","2NE1 Mash Up",[["_rMEiurrc10",880,100,"2023-07-21"]]],["kulosa","Oxlade","KU LO SA",[["WxUtRsUu5iY",21,74,"2023-08-12"]]],["walltowall","Chris Brown","Wall To Wall",[["F9BRF_BCb60",933,98,"2023-08-29"],["8vnwki4Tugs",571,97,"2024-09-09"],["ig:DC4nKdayuWS",0,0,"2024-11-27",1],["RqOoDX7WK7g",247,189,"2024-12-01"]]],["eta","뉴진스","ETA",[["S7WodL0lTKI",1574,40,"2023-09-05"]]],["안녕히","후디","안녕히",[["pAhI1Rs03Es",1031,113,"2023-09-08"],["MRF27q3_9ug",556,87,"2024-01-30"]]],["shy","페노메코","Shy (Eh O)",[["DJ2f7Bt6kLc",800,57,"2023-09-27"],["wLgsm9Pjgks",219,190,"2024-10-04"]]],["smoke","다이나믹듀오","Smoke",[["TdyKWGbAs1Y",1491,94,"2023-10-22"]]],["baggyjeans","NCT U","Baggy Jeans",[["CHcE0UN-s68",559,195,"2023-10-28"],["NBroxHeff8o",355,102,"2025-01-02"]]],["eyeonit","PARTYNEXTDOOR","Eye On It",[["VFq04MzZQ40",592,104,"2023-10-30"]]],["monterocallmebyyourname","Lil Nas X","MONTERO (Call Me By Your Name)",[["-_J-EdkzJz8",517,177,"2023-11-02"]]],["water@Tyla","Tyla","Water",[["QOWsPOFXgww",982,126,"2023-11-07"],["ig:CzZH-igPO57",0,0,"2023-11-08",2]]],["rightnow@쿠기","쿠기","Right Now",[["-O7WuGCtHQ4",520,165,"2023-11-10"]]],["sugarcoatnattysolo","KISS OF LIFE","Sugarcoat (NATTY solo)",[["o7cMxjXUMrQ",762,143,"2023-11-27"]]],["tellmehowyoufeel","Joy Enriquez","Tell Me How You Feel",[["3lAErluQolY",365,49,"2023-12-03"]]],["칠리","화사","칠리",[["4mu_nzbBobA",1137,120,"2023-12-08"]]],["istj","NCT DREAM","ISTJ",[["7KFs3qQ66u0",368,91,"2024-01-01"]]],["partygirls","Victoria Monét","Party Girls",[["zJGuPFiVbIc",418,165,"2024-01-24"],["DqC_yjgiQKs",284,167,"2024-06-29"],["uaAQQgYpROE",344,64,"2024-11-23"],["ig:DUV87t4iUsf",0,0,"2026-02-04",1],["FJqp-LDn6G4",204,113,"2026-02-17"]]],["drama","에스파","Drama",[["KMiby52WqPM",630,247,"2024-01-26"]]],["kissmethruthephone","Soulja Boy","Kiss Me Thru The Phone",[["h3ScWln1wJ8",374,115,"2024-02-19"]]],["yesand","Ariana Grande","Yes, And?",[["CJEulxYbbn4",507,210,"2024-02-22"]]],["maniac","비비지","MANIAC",[["KddFchIxs4M",739,108,"2024-02-25"],["P_S3y75rZnQ",841,265,"2024-04-16"]]],["tox","태연","TO. X",[["2bNVIR0Q90U",1132,193,"2024-02-28"]]],["heat","CAMO","HEAT",[["jfPVi5UZma8",427,142,"2024-03-15"]]],["truthordare","Tyla","Truth Or Dare",[["1_WW5rzuRTE",3239,151,"2024-03-18"],["v8knJEIzWdg",495,155,"2025-07-08"]]],["onmymama","Victoria Monét","On My Mama",[["YG_6lxk76Zo",410,240,"2024-03-25"],["LgWLZ7EEc08",174,98,"2025-02-22"]]],["easy","르세라핌","EASY",[["DPXq55lFQt8",598,120,"2024-03-30"],["yCtkhciFOOQ",219,68,"2025-09-28"]]],["dash","엔믹스","DASH",[["qQnCGoITCqI",402,100,"2024-04-09"]]],["tap","태용","TAP",[["08SLrnPYfM4",424,178,"2024-04-13"]]],["eeniemeenie","청하","EENIE MEENIE",[["h2Ax46casis",562,139,"2024-04-22"]]],["ig_onmybody","Tyla","On My Body",[["ig:C6LfR1Xvxfd",0,0,"2024-04-25",0]]],["ohmybody","Tyla & Becky G","Oh My Body",[["EMCmXDGFD3A",432,88,"2024-05-05"]]],["magnetic","아일릿","Magnetic",[["a9W9J5do7a4",495,171,"2024-05-13"]]],["spot","지코","Spot!",[["ig:C7UHKuivS2o",0,0,"2024-05-23",1],["sCFN2yVNKx8",634,62,"2024-05-29"],["ea-fhxBGWyo",1043,151,"2024-08-02"]]],["alone","쿠기","ALONE",[["J6nBSsAmJ6M",684,78,"2024-06-07"],["Kr8is3hi2y0",192,73,"2025-01-10"]]],["midastouch","KISS OF LIFE","Midas Touch",[["M82xW2IbUjw",313,77,"2024-06-20"]]],["needs","Tinashe","Needs",[["V-fShiJkUIo",540,88,"2024-06-24"]]],["jump","Tyla, Gunna & Skillibeng","Jump",[["qeJiimJnCek",786,182,"2024-06-26"]]],["nasty","Tinashe","Nasty",[["ig:C899R-gPx5C",0,0,"2024-07-03",2],["u6Y3iKpkS1w",739,53,"2024-07-09"]]],["noguidance","Tinashe","No Guidance (Remix)",[["ig:C9brW_ePdLR",0,0,"2024-07-15",0],["tIB61P8sGJA",1046,167,"2024-08-06"]]],["low","SZA","Low",[["2V-qfaxxni4",465,120,"2024-07-29"],["kWhjWtNljNw",490,82,"2025-09-11"],["ig:DOsnBLLiaDx",0,0,"2025-09-17",2]]],["chika","Tabber","Chi-ka",[["ig:C-vq_UeT_PG",0,0,"2024-08-16",1],["miZj0rhMB_w",718,163,"2024-08-22"]]],["lolo","Destiny Rogers","Lo Lo",[["_A8AzaNGhWw",433,98,"2024-09-07"]]],["rockstar","리사","Rockstar",[["ZOIWkZLs7Ak",490,222,"2024-09-18"],["ig:DFMXv6uvv3F",0,0,"2025-01-24",1],["RV17YIexyp0",433,94,"2025-01-31"]]],["아마겟돈","에스파","아마겟돈",[["ig:DAkfD4oPfr8",0,0,"2024-10-01",1],["YlUtRMeYFHY",287,142,"2024-10-24"]]],["pop","Adanna Duru","POP!",[["QiE01RTcIy4",229,117,"2024-10-02"],["ig:DBHaAL7zore",0,0,"2024-10-14",0],["LLXODE5L_y8",367,121,"2024-11-07"],["ig:DX5lPzqiTD5",0,0,"2026-05-04",0]]],["삐그덕","NCT 127","삐그덕",[["zn6cCdfmBPY",886,263,"2024-10-05"],["ig:DA2K5OtvkyP",0,0,"2024-10-08",1]]],["señorita","페노메코","Señorita",[["WI_o3o193Sg",237,158,"2024-10-16"],["ig:DCL2DBoP9nj",0,0,"2024-11-10",2],["jR08g6IPyJA",329,207,"2024-11-26"],["ig:DGdh4T5vqQc",0,0,"2025-02-24",0]]],["lucky","라이즈","Lucky",[["CeYNbr2_f7I",266,78,"2024-10-21"]]],["useyourbody","Dreya Mac","Use Your Body",[["2ca3fIMA4CI",299,73,"2024-11-01"],["5x6lDBRIkUE",201,164,"2024-12-04"],["ig:DJL0y0DvgVr",0,0,"2025-05-03",2],["ig:DJt72eQPogC",0,0,"2025-05-16",1],["W1ak_Bb-7_s",155,48,"2025-05-17"]]],["aurora","페노메코","Aurora",[["wvz-3V3sfsQ",320,126,"2024-11-03"],["sDpKJD0NYVg",297,50,"2024-12-28"]]],["별별별","엔믹스","별별별 (See That?)",[["YFyXl2od0nc",258,125,"2024-11-04"]]],["soundgasm","Rema","Soundgasm",[["HQanchihsCc",452,185,"2024-11-06"],["ig:DCE2QGSvg-d",0,0,"2024-11-07",1],["J5Vn-rF3ONg",152,97,"2025-09-15"],["ig:DS5eoplkmgt",0,0,"2025-12-30",1]]],["아수라발발타","페노메코","아수라발발타",[["QKzqLm0p9bk",425,275,"2024-11-19"],["ig:DE31Hg8vGxb",0,0,"2025-01-16",1],["tg9vRE5lXFc",577,186,"2025-01-26"]]],["merrymerrychristmas","박재범","Merry Merry Christmas",[["ig:DEAGl3Mv0NO",0,0,"2024-12-25",1],["9RNz98E_u0g",262,70,"2025-01-08"]]],["sweeeet","Amaarae","Sweeeet",[["ig:DENLf3lvMAy",0,0,"2024-12-30",0],["vgL0wbrKINc",225,150,"2025-01-16"],["ig:DTS4EYuCU9E",0,0,"2026-01-09",1]]],["ig_bigboy","Normani","Big Boy",[["ig:DEfYKqivTZW",0,0,"2025-01-06",0],["ig:DKD3vHLPuVk",0,0,"2025-05-25",3]]],["ig_romeo&juliesha","Shay Lia","ROMEO & JULIESHA",[["ig:DEyoNimP3MD",0,0,"2025-01-14",2],["ig:DF__GoKP4NO",0,0,"2025-02-13",1]]],["ig_skrr","김하온 & 지젤","Skrr",[["ig:DFEnb5FPALM",0,0,"2025-01-21",1],["ig:DRM5QvyCdyh",0,0,"2025-11-18",1]]],["ig_bequiet","Kiana Ledé","Be Quiet",[["ig:DFW7ShBPqh2",0,0,"2025-01-28",3],["ig:DM7t1DvPdtf",0,0,"2025-08-04",6]]],["ig_it'savibe","2 Chainz","It's a Vibe",[["ig:DGMOK5szuE5",0,0,"2025-02-17",1],["ig:DOV1hzxia9u",0,0,"2025-09-08",3]]],["ig_extral","제니 & Doechii","ExtraL",[["ig:DG2D2h2P33w",0,0,"2025-03-06",1]]],["ig_candyman","Flyana Boss","Candyman",[["ig:DHDGwKbPHOu",0,0,"2025-03-11",0],["ig:DV3JExlCc8_",0,0,"2026-03-14",0]]],["fxckuptheworld","리사","FXCK UP THE WORLD (Vixi Solo ver.)",[["ig:DHTZVubPSYs",0,0,"2025-03-17",0],["ig:DMR37_yvx6n",0,0,"2025-07-19",2],["ig:DZhZOfhCa9C",0,0,"2026-06-13",2],["88vefYyEj74",231,62,"2026-07-03"]]],["drinksorcoffee","로제","drinks or coffee",[["ig:DHYzsDCvmRt",0,0,"2025-03-19",2],["hSbpV3S1qP4",199,73,"2025-03-23"],["ig:DbASxOxpznB",2834,0,"2026-07-20",1]]],["ig_nightslikethis","Kehlani","Nights Like This",[["ig:DH0hBcyvEiq",0,0,"2025-03-30",2],["ig:DJRXGgrva2h",0,0,"2025-05-05",2],["99shST_k6Gk",0,0,"2025-05-20"],["ig:DJ5wL1TPuH4",5488,0,"2025-05-21",1]]],["ig_open(passionate)","Kehlani","Open (Passionate)",[["ig:DH8ukwrPIyg",0,0,"2025-04-02",1],["ig:DMp21CjPx6U",0,0,"2025-07-28",1],["ig:DOv45pBCTJj",0,0,"2025-09-18",2]]],["badnews","KISS OF LIFE","Bad News",[["ig:DIFhn14ziWS",0,0,"2025-04-06",1],["aHqPuBURvHs",201,78,"2025-04-15"]]],["ig_likejennie","제니","like JENNIE",[["ig:DIIWF62PaOz",0,0,"2025-04-07",2],["ig:DaXitTpJpo2",3619,0,"2026-07-04",1]]],["passion","Dina Ayada","Passion!",[["ig:DJB-DPbJ3KV",0,0,"2025-04-29",0],["YIIAM2HL0E0",269,32,"2025-05-05"],["Mt6xc72XBck",197,61,"2025-06-26"]]],["ig_withtheie(wayup)","제니","with the IE (way up)",[["ig:DJa5ZGTP4-R",0,0,"2025-05-09",1],["ig:DPjZsexiSGD",0,0,"2025-10-08",1]]],["ig_kk","페노메코","KK",[["ig:DJlHO8nP3LA",0,0,"2025-05-13",3]]],["ig_nobodyknows","KISS OF LIFE","Nobody Knows",[["ig:DKGjzTevcXP",0,0,"2025-05-26",3]]],["stress","청하","STRESS",[["ig:DKJEaSfPy6H",0,0,"2025-05-27",1],["ig:DMZ-nb1PNZF",0,0,"2025-07-22",1],["tK3SxnrEFZM",527,79,"2025-08-03"],["ig:DNbBsusvw2v",0,0,"2025-08-16",1]]],["ig_laptop","Kalash & Maureen","Laptop",[["ig:DKbUL26PrNI",0,0,"2025-06-03",1],["ig:DNND8qRvx5P",0,0,"2025-08-11",1]]],["boasty","Wiley","Boasty",[["ig:DKpT9pHv8FK",0,0,"2025-06-08",0],["ig:DLjQJPwv7u8",0,0,"2025-07-01",0],["N-Yy9jQLfZo",163,70,"2025-07-05"]]],["ig_305","Jordan Adetunji","305",[["ig:DKr3O_zPLzx",0,0,"2025-06-09",0],["ig:DNlLOI9PtBm",0,0,"2025-08-20",0]]],["tatata","Bayanni & Jason Derulo","Ta Ta Ta",[["ig:DKzoGwUv7-8",0,0,"2025-06-12",1],["ig:DLNuHj0z2Bc",0,0,"2025-06-22",1],["viTQWhOsYDs",321,86,"2025-06-23"]]],["ig_urrrge","Doja Cat","URRRGE",[["ig:DK9S_BSviWX",0,0,"2025-06-16",0],["ig:DM0OTumP3xo",0,0,"2025-08-01",0]]],["offame","Davido","Offa Me",[["ig:DLJ70bFPD3i",0,0,"2025-06-21",2],["8FHStyCmerM",796,66,"2025-06-27"],["ig:DMfwzNNPBNG",0,0,"2025-07-24",1]]],["ig_feelthebass","Josh Levi","Feel the Bass",[["ig:DLROSEmPlbz",0,0,"2025-06-24",0],["ig:DLrcb_WvuFS",0,0,"2025-07-04",0]]],["famous","ALLDAY PROJECT","FAMOUS",[["ig:DLfedn8PrR7",0,0,"2025-06-29",2],["0zn0qyPri2I",572,115,"2025-07-15"]]],["ig_sensational","Chris Brown","Sensational",[["ig:DLmgNdrv1jz",0,0,"2025-07-02",1],["ig:DNGJiItv7Au",0,0,"2025-08-08",1]]],["dirtywork","에스파","Dirty Work",[["ig:DMPsHflPK_n",0,0,"2025-07-18",1],["DBlSZCw-8uU",594,91,"2025-07-24"],["ig:DMxsdoRPoKw",0,0,"2025-07-31",1]]],["wicked","ALLDAY PROJECT","Wicked",[["ig:DMX2p81P3la",0,0,"2025-07-21",1],["ig:DNSGF1qPoEh",0,0,"2025-08-13",1],["ig:DaFZ5ebiRB0",0,0,"2026-06-27",2],["WZWstr-8hgE",169,38,"2026-07-18"]]],["ig_allyours","Normani","All Yours",[["ig:DMcIEbwPKar",0,0,"2025-07-23",1],["ig:DOiZH4JCYrg",0,0,"2025-09-13",1]]],["뛰어","블랙핑크","뛰어 (Jump)",[["ig:DM2zBAHPYCz",0,0,"2025-08-02",2],["ig:DNXgpF1PGYC",3409,0,"2025-08-15",1],["DAJM6M1mSBk",203,52,"2025-08-18"],["ig:DNidjo_vJHe",0,0,"2025-08-19",1]]],["lipshipskiss","KISS OF LIFE","Lips Hips Kiss",[["ig:DNIVgmnPlgh",0,0,"2025-08-09",1],["CXSNX82Mjgs",227,54,"2025-08-26"]]],["ig_rush","Troye Sivan","Rush",[["ig:DNf_UoWv0q2",0,0,"2025-08-18",1],["ig:DNqTd-vpyea",0,0,"2025-08-22",1]]],["ig_fe!n","Travis Scott","FE!N",[["ig:DN3InnKUna8",0,0,"2025-08-27",0],["ig:DPESyAsiTKZ",0,0,"2025-09-26",0],["ig:DY9ti64Cbh_",0,0,"2026-05-30",0]]],["ig_queentings","Masego","Queen Tings",[["ig:DObFiIwk6ec",6326,0,"2025-09-10",1],["ig:DQYpkJTCXdo",0,0,"2025-10-29",3]]],["ig_ready2rumble","ALL(H)OURS","READY 2 RUMBLE",[["ig:DOnJEv_CX4b",6097,0,"2025-09-15",1]]],["dontjealousme","Tekno","Don't Jealous Me",[["p18ZL-I3JS4",184,78,"2025-09-21"],["ig:DTFJHfYiYYT",0,0,"2026-01-04",1]]],["ig_folded","Kehlani","Folded",[["ig:DPoYPEliSxn",1997,0,"2025-10-10",1]]],["ig_allthegirls","kwn","All the Girls",[["ig:DQDc20RiWfn",0,0,"2025-10-21",1]]],["whiplash","에스파","Whiplash",[["ig:DQOdPvPie82",0,0,"2025-10-25",1],["iOeWJby_8nU",545,85,"2025-10-31"],["exSKIOPXcY4",245,109,"2025-12-19"]]],["losecontrol","Missy Elliott","Lose Control",[["1VhJdzw4AtI",180,75,"2025-11-20"]]],["theboyismine","Ariana Grande","the boy is mine",[["ig:DTia-kEiQIj",1881,0,"2026-01-15",1],["ig:DTqD4bviTnG",0,0,"2026-01-18",1],["tbyHbEE7DOk",1033,92,"2026-01-23"]]],["ig_lullaby","Jaydon","Lullaby",[["ig:DTx13N6iRkW",0,0,"2026-01-21",1],["ig:DUgGHHtCRQD",0,0,"2026-02-08",1]]],["ig_cockiness(loveit)","Rihanna","Cockiness (Love It)",[["ig:DUqjvCLCRCA",2033,0,"2026-02-12",1]]],["lickthebeat","Parris Goebel","Lick the Beat",[["ig:DUxDnqHiZEG",0,0,"2026-02-15",0],["ig:DVgmAZECXsD",1925,0,"2026-03-05",1],["7R1me63Dz5U",370,128,"2026-03-06"],["ig:DV_POimieEg",2165,0,"2026-03-17",0]]],["ig_fivemore","kwn","Five More",[["ig:DU5x4TZiVma",0,0,"2026-02-18",0],["ig:DVi9m_9ic9f",1088,0,"2026-03-06",1]]],["ig_brukdown","Major Lazer","BRUK DOWN",[["ig:DVbU82WiV3k",0,0,"2026-03-03",1],["ig:DV1KD4VCUfO",1701,0,"2026-03-13",1],["ig:DZ0Kjv_ifl9",0,0,"2026-06-20",1]]],["hypnotize","XG","Hypnotize",[["ig:DVlrjcViUsn",0,0,"2026-03-07",1],["ig:DWOtXjvibQ_",3839,0,"2026-03-23",1],["ig:DWknCG4idnh",2131,0,"2026-04-01",1],["B7r97H0Bwu0",292,83,"2026-04-02"]]],["ig_whatcomesnext","Ragz Originale","What Comes Next",[["ig:DWY4dIiCSgQ",1723,0,"2026-03-27",0],["ig:DWyI6HaCWOA",0,0,"2026-04-06",0]]],["ig_don'tbreakmyheartbaby","Parris Goebel","Don't Break My Heart Baby",[["ig:DWbGH1RiVYu",0,0,"2026-03-28",0],["ig:DWsgY_NCbpc",1722,0,"2026-04-04",0],["ig:DXIqvWFCX_f",0,0,"2026-04-15",0]]],["ig_basement","Jvck James","Basement",[["ig:DWnfFmHCVs4",0,0,"2026-04-02",1],["ig:DYJZBzgiYTz",0,0,"2026-05-10",1]]],["bodyfavors","Jae Stephens","Body Favors",[["IzjKVLZdhVQ",174,76,"2026-04-14"],["ig:DXGFhpUiWKW",1822,0,"2026-04-14",1],["ig:DXRHqkEiTB9",1678,0,"2026-04-18",0]]],["ig_물들이자","Marv","물들이자",[["ig:DXLfPvKidhi",3000,0,"2026-04-16",1],["ig:DXVhRQ9CdK1",1899,0,"2026-04-20",1]]],["meandmy","블랙핑크","Me and my",[["ig:DYizysCEigT",0,0,"2026-05-20",3],["4kVaJujoAOc",217,89,"2026-05-21"],["LsrOARvpmsE",65,46,"2026-05-27"],["ig:DZEuQrFCeBT",0,0,"2026-06-02",1]]],["mirror","백예린","Mirror",[["ig:DYrfPa4iV7W",0,0,"2026-05-23",0],["lHbA9e8oX34",155,78,"2026-06-04"]]],["coconut","SAILORR","COCONUT",[["ig:DaesBKiJ0GG",4990,0,"2026-07-07",0],["xoZyzomYwWQ",479,64,"2026-08-02"]]],["bad","에이티즈","BAD",[["xcOyTiU-Pa0",698,40,"2026-09-29"],["ig:DfMYEkHJxtE",3161,0,"2026-11-01",0]]],["confident","Justin Bieber","Confident",[["OY8iuZNpD7g",245,38,"2026-10-04"],["ig:DfOkpgrJCpY",3235,0,"2026-11-02",1]]],["meow","MEOVV","MEOW",[["nJPH9VYnplY",666,43,"2026-10-13"],["ig:DfWMKLkNDiN",1753,0,"2026-11-05",0]]],["pose","Rihanna","Pose",[["TKhXq6QF6Y4",411,62,"2026-10-21"],["ig:DfYwWSGtU6T",2509,0,"2026-11-06",1]]],["girls","The Kid LAROI","GIRLS",[["MjxVY9939cY",322,67,"2026-10-26"],["ig:DfTpD9TtEKS",6198,0,"2026-11-04",1]]],["ig_sunkiss","TUIDE","SUN KISS",[["ig:DfRFAE8JOqt",3358,0,"2026-11-03",1]]],["fuksumn","¥$, Kanye West, Ty Dolla $ign","Fuk Sumn",[["v7v_Lwj1CjE",111,35,"2026-11-06"],["ig:DffG3CqNCAx",1837,0,"2026-11-08",0],["ig:DfqzTPNNJI-",1519,0,"2026-11-13",0]]],["kickinback","Mila J","Kickin' Back",[["ig:Dfhdhm-NYbn",1947,0,"2026-11-09",0],["qNlQKYlNZhw",128,32,"2026-12-01"]]],["soaked","Shy Smith","Soaked",[["ig:DfjGkB0tYBj",24000,0,"2026-11-10",1],["ig:Dfty3foNNlW",7930,0,"2026-11-14",0],["ig:Df6N4THtH-a",16000,0,"2026-11-19",1],["_rkQTJzZRfM",537,39,"2026-12-02"]]],["outtasight","MISSU","Outtasight",[["ig:DflrgtoNiL0",3447,0,"2026-11-11",1],["ig:Df8kpAPp9lF",36000,0,"2026-11-20",1],["ig:DgOi3QdtJZ5",3740,0,"2026-11-27",1],["ig:DgXtT8ntbiP",10000,0,"2026-11-30",1],["ig:DgZ56L8NLCe",12000,0,"2026-12-01",1],["quazMffqWXA",85,43,"2026-12-22"]]],["ig_circle","SAAY","Circle",[["ig:DfoZHyBtlWA",1944,0,"2026-11-12",1],["ig:Df0227VNOnH",2483,0,"2026-11-17",1]]],["slick","Victony","SLICK",[["ig:DgBzc2iNctM",2995,0,"2026-11-22",1],["ig:DgMEnL-t1gG",35000,0,"2026-11-26",1],["ig:DgUDcsHtMzc",4190,0,"2026-11-29",1],["ig:DgfbD8eNJ9n",1791,0,"2026-12-03",1],["ig:DhApifeNYME",4991,0,"2026-12-16",1],["BRXEXnM2uo4",95,41,"2026-12-22"]]],["ig_thatgirl","Tyla","THAT GIRL",[["ig:DgR9LNctD0u",3247,0,"2026-11-28",1],["ig:DgvBZDjtiuD",3242,0,"2026-12-09",1],["ig:Dg7HT05N4Cm",2599,0,"2026-12-14",1],["ig:DhExGDXtBkV",1859,0,"2026-12-18",1],["ig:DhUConlNQkg",1950,0,"2026-12-24",1]]],["ig_iconic","CL","ICONIC",[["ig:DgkvU3UNeMY",2301,0,"2026-12-05",0],["ig:DgytMqxt6er",2342,0,"2026-12-11",1],["ig:Dg9_J33NW0C",1099,0,"2026-12-15",1]]],["ig_whendidyougethot?","Sabrina Carpenter","When Did You Get Hot?",[["ig:Dg16o88tNlo",3215,0,"2026-12-12",0],["ig:DhNsfslN4Ok",4274,0,"2026-12-21",1]]],["ig_depends","XG","DEPENDS",[["ig:DhIFKnrNMlN",2752,0,"2026-12-19",0]]]]</script>
+<script>{
+const $=i=>document.getElementById(i),esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+const BASE=JSON.parse($('data').textContent).map(([k,a,s,c])=>({k,a,s,c}));
+const LS='taerin-worldcup-v1',load=()=>{try{return JSON.parse(localStorage.getItem(LS))||{}}catch{return{}}};
+const S=Object.assign({pins:[],outs:[],mine:[],names:{},size:32,order:'views',years:[],mode:'one',who:['나','친구'],auto:true,game:null},load());
+const save=()=>{try{localStorage.setItem(LS,JSON.stringify(S))}catch{}};
+const FILE=location.protocol==='file:';
+const songs=()=>[...BASE,...S.mine];
+let MAP={};const remap=()=>{MAP={};songs().forEach(o=>MAP[o.k]=o)};remap();
+
+const KEYS=['pins','outs','mine','names','size','order','years','mode'];
+const b64=s=>btoa(String.fromCharCode(...new TextEncoder().encode(s))).replace(/\+/g,'-').replace(/\//g,'_').replace(/=+$/,''),unb=s=>new TextDecoder().decode(Uint8Array.from(atob(s.replace(/-/g,'+').replace(/_/g,'/')),c=>c.charCodeAt(0)));
+let got=false;if(location.hash.startsWith('#s=')){try{const x=JSON.parse(unb(location.hash.slice(3))),A=Array.isArray,str=v=>typeof v==='string';
+ if(A(x.pins))S.pins=x.pins.filter(str);if(A(x.outs))S.outs=x.outs.filter(str);if(A(x.years))S.years=x.years.filter(y=>/^20\d\d$/.test(y));
+ if([0,8,16,32,64,128].includes(x.size))S.size=x.size;if(['views','even','old','new','rand'].includes(x.order))S.order=x.order;if(['one','two'].includes(x.mode))S.mode=x.mode;
+ if(x.names&&typeof x.names==='object')S.names=Object.fromEntries(Object.entries(x.names).filter(([,v])=>str(v)));
+ if(A(x.mine))S.mine=x.mine.filter(o=>o&&str(o.k)&&str(o.s)&&str(o.a)&&A(o.c)&&o.c.length&&o.c.every(c=>A(c)&&/^(ig:)?[\w-]{5,20}$/.test(c[0])&&/^\d{4}-\d\d-\d\d$/.test(c[3]))).map(o=>({k:o.k,a:o.a,s:o.s,c:o.c.map(c=>[c[0],+c[1]||0,+c[2]||0,c[3]])}));
+ S.game=null;got=true;remap()}catch{}history.replaceState(null,'',location.pathname+location.search)}
+S.pins=S.pins.filter(k=>MAP[k]);S.outs=S.outs.filter(k=>MAP[k]);
+const T=o=>S.names[o.k]||o.s,full=o=>(o.a?o.a+' – ':'')+T(o);
+const yr=c=>c[3].slice(0,4),views=o=>Math.max(...o.c.map(c=>c[1])),kind=c=>!c[0].startsWith('ig:')?3:!c[4]?2:c[4]>1?1:0,only=o=>o.c.every(c=>c[4]===1),best=o=>o.c.reduce((m,c,i)=>kind(c)>kind(o.c[m])||kind(c)===kind(o.c[m])&&c[1]>o.c[m][1]?i:m,0);
+const num=n=>n.toLocaleString('ko-KR'),ym=d=>d.slice(0,4)+'년 '+ +d.slice(5,7)+'월';
+const ig=v=>v.startsWith('ig:'),url=v=>ig(v)?'https://www.instagram.com/p/'+v.slice(3)+'/':'https://www.youtube.com/watch?v='+v;
+const th=v=>ig(v)?'':`background-image:url(https://i.ytimg.com/vi/${v}/mqdefault.jpg)`;
+const shuf=a=>{a=[...a];for(let i=a.length-1;i>0;i--){const j=Math.random()*(i+1)|0;[a[i],a[j]]=[a[j],a[i]]}return a};
+const YEARS=[...new Set(BASE.flatMap(o=>o.c.map(yr)))].sort();
+
+/* ---------- 출전곡 고르기 ---------- */
+let rnd={};const rk=k=>rnd[k]??=Math.random();
+function pickLineup(){
+ const pins=S.pins.filter(k=>!S.outs.includes(k)).map(k=>MAP[k]),inY=o=>!S.years.length||o.c.some(c=>S.years.includes(yr(c)));
+ let r=songs().filter(o=>!S.pins.includes(o.k)&&!S.outs.includes(o.k)&&!only(o)&&inY(o));
+ const byV=(a,b)=>views(b)-views(a);
+ if(S.order==='views')r.sort(byV);
+ if(S.order==='old')r.sort((a,b)=>a.c[0][3]<b.c[0][3]?-1:1);
+ if(S.order==='new')r.sort((a,b)=>a.c.at(-1)[3]>b.c.at(-1)[3]?-1:1);
+ if(S.order==='rand')r.sort((a,b)=>rk(a.k)-rk(b.k));
+ if(S.order==='even'){const g={};r.sort(byV).forEach(o=>(g[yr(o.c[0])]??=[]).push(o));const q=Object.keys(g).sort().map(y=>g[y]);r=[];while(q.some(x=>x.length))q.forEach(x=>x.length&&r.push(x.shift()))}
+ const pool=pins.length+r.length;let n=S.size||pool;
+ if(S.size)while(n<pins.length)n*=2;
+ n=Math.min(n,pool);
+ return{list:[...pins,...r].slice(0,n),pool,pins:pins.length};
+}
+const seg=(id,opts,cur,on)=>{$(id).innerHTML=opts.map(([v,l])=>`<button data-v="${v}" aria-pressed="${Array.isArray(cur)?(cur.length?cur.includes(v):v===''):String(cur)===String(v)}">${l}</button>`).join('');$(id).onclick=e=>{const b=e.target.closest('button');if(b){on(b.dataset.v);save();draw()}}};
+let tab='all';
+function draw(){
+ const L=pickLineup();
+ seg('size',[[8,'8강'],[16,'16강'],[32,'32강'],[64,'64강'],[128,'128강'],[0,'전곡']],S.size,v=>S.size=+v);
+ seg('order',[['views','조회수 높은 순'],['even','연도별 골고루'],['old','오래된 순'],['new','최신 순'],['rand','랜덤']],S.order,v=>{S.order=v;if(v==='rand')rnd={}});
+ seg('years',[['','전체'],...YEARS.map(y=>[y,y])],S.years,v=>{if(!v)S.years=[];else S.years=S.years.includes(v)?S.years.filter(y=>y!==v):[...S.years,v]});
+ seg('mode',[['one','상의해서 한 번에'],['two','각자 고르고 비교']],S.mode,v=>S.mode=v);
+ $('names').hidden=S.mode!=='two';$('n0').value=S.who[0];$('n1').value=S.who[1];
+ $('modeNote').textContent=S.mode==='two'?'둘이 같으면 바로 통과, 갈리면 가위바위보! 끝나면 취향 일치율이 나와요.':'같이 보고 한 쪽을 누르면 다음 대결로 넘어가요.';
+ const n=L.list.length;
+ $('sum').textContent=`2019년부터 ${num(songs().length)}곡, 영상 ${num(songs().reduce((t,o)=>t+o.c.length,0))}개. 이번에는 ${n}곡이 나가고, 대결은 모두 ${Math.max(0,n-1)}번이에요.`;
+ const w=[];if(S.size&&L.pins>S.size)w.push(`고정한 곡이 ${L.pins}곡이라 ${n}곡으로 늘렸어요.`);else if(S.size&&n<S.size)w.push(`조건에 맞는 곡이 ${n}곡뿐이에요.`);
+ if(n>2&&(n&(n-1)))w.push('딱 떨어지는 강수가 아니라서 예선부터 시작해요.');
+ $('sizeNote').textContent=w.join(' ')||`고정 ${L.pins}곡 + 자동으로 ${n-L.pins}곡`;
+ $('start').disabled=n<2;$('resume').hidden=!S.game;
+ $('mosaic').innerHTML=L.list.slice(0,12).map(o=>`<div class="${th(o.c[best(o)][0])?'':'nt'}" style="${th(o.c[best(o)][0])}"><span>${esc(T(o))}</span></div>`).join('');
+ seg('tabs',[['all','전체 '+songs().length],['in','이번 출전 '+n],['pin','고정 '+S.pins.length],['out','제외 '+S.outs.length]],tab,v=>tab=v);
+ list(L);
+}
+function list(L=pickLineup()){
+ const q=$('q').value.trim().toLowerCase().replace(/\s/g,''),inn=new Set(L.list.map(o=>o.k));
+ let r=tab==='in'?L.list:songs().filter(o=>tab==='all'||(tab==='pin'?S.pins:S.outs).includes(o.k));
+ if(q)r=r.filter(o=>(o.a+T(o)+o.s).toLowerCase().replace(/\s/g,'').includes(q));
+ $('list').innerHTML=r.map(o=>{const p=S.pins.includes(o.k),x=S.outs.includes(o.k),ds=[...new Set(o.c.map(yr))];
+  return`<div class="row${x?' out':''}" data-k="${esc(o.k)}"><button class="th" data-d="play" style="${th(o.c[best(o)][0])}" aria-label="${esc(full(o))} 미리 보기">${ig(o.c[best(o)][0])?'인스타':''}</button><button class="nm" data-d="name" title="눌러서 이름 바꾸기"><b>${esc(T(o))}</b><span>${o.a?esc(o.a)+', ':''}${ds.join('·')}${o.c.length>1?`, 영상 ${o.c.length}개`:''}${views(o)?`, 조회 ${num(views(o))}`:''}${only(o)?', 인스타에서만 재생':''}</span></button><div class="bt"><button data-d="pin" aria-pressed="${p}">고정</button><button class="x" data-d="out" aria-pressed="${x}">제외</button></div></div>`}).join('')||'<p>해당하는 안무가 없어요.</p>';
+}
+$('list').onclick=e=>{const b=e.target.closest('[data-d]');if(!b)return;const k=b.closest('.row').dataset.k,o=MAP[k],d=b.dataset.d;
+ const tg=(n,m)=>{const on=S[n].includes(k);S[n]=on?S[n].filter(x=>x!==k):[...S[n],k];if(!on)S[m]=S[m].filter(x=>x!==k)};
+ if(d==='play')return preview(o);
+ if(d==='name'){const n=prompt('노래 이름을 바꿀까요?',T(o));if(n===null)return;if(n.trim()&&n.trim()!==o.s)S.names[k]=n.trim();else delete S.names[k]}
+ if(d==='pin')tg('pins','outs');if(d==='out')tg('outs','pins');
+ save();draw();[...document.querySelectorAll('.row')].find(r=>r.dataset.k===k)?.querySelector(`[data-d=${d}]`)?.focus({preventScroll:true})};
+$('q').oninput=()=>list();
+for(const i of[0,1])$('n'+i).onchange=e=>{S.who[i]=e.target.value.trim()||['나','친구'][i];save()};
+$('addf').onsubmit=e=>{e.preventDefault();const u=$('au').value.trim();
+ const y=u.match(/(?:v=|youtu\.be\/|shorts\/|embed\/|live\/)([\w-]{11})/),g=u.match(/instagram\.com\/(?:[\w.]+\/)?(?:reels?|p)\/([\w-]+)/),v=y?y[1]:g?'ig:'+g[1]:'';
+ if(!v){$('au').setCustomValidity('유튜브나 인스타 영상 링크인지 확인해 주세요.');$('au').reportValidity();return}
+ const k='my_'+v;S.mine=S.mine.filter(o=>o.k!==k);S.mine.push({k,a:$('aa').value.trim(),s:$('as').value.trim(),c:[[v,0,0,new Date().toLocaleDateString('sv')]]});
+ if(!S.pins.includes(k))S.pins.push(k);S.outs=S.outs.filter(x=>x!==k);remap();save();e.target.reset();tab='pin';draw();$('tabs').scrollIntoView({block:'center'})};
+$('au').oninput=()=>$('au').setCustomValidity('');
+
+/* ---------- 재생 ---------- */
+let api=null;const ytReady=()=>api??=new Promise(r=>{if(FILE)return r(null);const t=setTimeout(()=>r(null),9000);window.onYouTubeIframeAPIReady=()=>{clearTimeout(t);r(window.YT)};const s=document.createElement('script');s.src='https://www.youtube.com/iframe_api';s.onerror=()=>r(null);document.head.append(s)});
+const fb=(el,v)=>{el.classList.remove('ig');el.innerHTML=`<div class="fb" style="${th(v)}"><a href="${url(v)}" target="_blank" data-pop>${ig(v)?'인스타그램':'유튜브'} 작은 창으로 보기</a></div>`};
+const LIC=new Set();const relic=()=>songs().forEach(o=>o.c.forEach(c=>c[4]===1&&LIC.add(c[0])));relic();
+const igf=(el,v)=>{el.classList.add('ig');el.innerHTML=`<iframe data-ig src="https://www.instagram.com/p/${v.slice(3)}/embed/" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin" title="인스타그램 안무 영상"></iframe>`;fit()};
+const fit=()=>document.querySelectorAll(".scr.ig").forEach(e=>e.style.setProperty("--z",Math.min(1,e.clientHeight/560,e.clientWidth/400)));addEventListener("resize",fit);
+let popw=null;document.addEventListener('click',e=>{const a=e.target.closest('a[data-pop]');if(!a)return;const g=a.href.includes('instagram'),w=g?480:1000,h=g?860:640;try{popw?.close()}catch{}
+ popw=window.open(a.href,'dancepop',`popup,width=${w},height=${h},left=${Math.max(0,screenX+(outerWidth-w)/2)},top=${Math.max(0,screenY+(outerHeight-h)/2)}`);if(popw)e.preventDefault()});
+let lastF=null;setInterval(()=>{const f=document.activeElement;if(f===lastF)return;lastF=f;if(!f?.matches?.('iframe[data-ig]'))return;for(const i of[0,1])if($('v'+i).contains(f)){f.dataset.on=1;const p=P[1-i];if(p?.ok)try{p.pauseVideo()}catch{}const o=$('v'+(1-i)).querySelector('iframe[data-ig]');if(o)o.src=o.src}},250);
+const P=[null,null],tok=[0,0],cur=['',''];
+async function put(i,v,play){
+ const el=$('v'+i),t=++tok[i];cur[i]=v;
+ if(ig(v)){kill(i);return LIC.has(v)?fb(el,v):igf(el,v)}if(FILE){kill(i);return fb(el,v)}
+ el.classList.remove('ig');
+ if(P[i]?.ok){try{P[i][play?'loadVideoById':'cueVideoById'](v);return}catch{}}
+ const YT=await ytReady();if(t!==tok[i])return;if(!YT)return fb(el,v);
+ kill(i);el.innerHTML='<div></div>';
+ const p=P[i]=new YT.Player(el.firstChild,{videoId:v,playerVars:{playsinline:1,rel:0,autoplay:play?1:0},events:{
+  onReady:()=>{p.ok=true;if(P[i]===p&&cur[i]!==v)p.cueVideoById(cur[i])},
+  onStateChange:e=>{if(P[i]!==p)return;if(e.data===1){const o=P[1-i];if(o?.ok&&o.getPlayerState()===1)o.pauseVideo();const g=$('v'+(1-i)).querySelector('iframe[data-ig]');if(g&&g.dataset.on){g.src=g.src;delete g.dataset.on}}
+   if(e.data===0&&i===0&&S.auto&&P[1]?.ok&&P[1].getPlayerState()!==1)P[1].playVideo()},
+  onError:()=>{if(P[i]===p){kill(i);fb(el,cur[i])}}}});
+}
+const kill=i=>{const p=P[i];P[i]=null;try{p?.destroy()}catch{}$('v'+i).innerHTML=''};
+const frame=(el,v,play)=>{if(ig(v))return LIC.has(v)?fb(el,v):igf(el,v);if(FILE)return fb(el,v);el.classList.remove('ig');el.innerHTML=`<iframe src="https://www.youtube.com/embed/${v}?playsinline=1&rel=0${play?'&autoplay=1':''}" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" referrerpolicy="strict-origin-when-cross-origin" title="안무 영상"></iframe>`};
+function preview(o){$('dt').textContent=full(o);frame($('dv'),o.c[best(o)][0],true);$('dlg').showModal()}
+$('dx').onclick=()=>$('dlg').close();$('dlg').onclose=()=>$('dv').innerHTML='';$('dlg').onclick=e=>{if(e.target===$('dlg'))$('dlg').close()};
+
+/* ---------- 대결 ---------- */
+const show=id=>{for(const x of['setup','play','end'])$(x).hidden=x!==id;scrollTo(0,0)};
+function newGame(keys){
+ const n=keys.length;let p2=1;while(p2*2<=n)p2*=2;let g;
+ if(p2===n)g={cur:shuf(keys),bye:[]};
+ else{const m=n-p2,lo=[...keys].sort((a,b)=>S.pins.includes(a)-S.pins.includes(b)||views(MAP[a])-views(MAP[b])).slice(0,2*m);g={cur:shuf(lo),bye:keys.filter(k=>!lo.includes(k)),pre:true}}
+ S.game={...g,next:[],i:0,log:[],keys,done:0,same:0};save();S.votes=null;match();
+}
+const G=()=>S.game,label=g=>g.pre?'예선':g.cur.length===2?'결승':g.cur.length+'강';
+let votes=[null,null],lock=false,ch=[0,0];
+function match(){
+ const g=G();show('play');lock=false;votes=[null,null];$('split').hidden=true;
+ const ks=[g.cur[g.i*2],g.cur[g.i*2+1]];
+ $('rl').textContent=label(g);$('rn').textContent=`${g.i+1} / ${g.cur.length/2}`;
+ $('pg').style.width=g.done/(g.keys.length-1)*100+'%';$('undo').disabled=!g.log.length;$('undo').style.opacity=g.log.length?1:.4;
+ $('auto').setAttribute('aria-pressed',S.auto);
+ ks.forEach((k,i)=>{const o=MAP[k];ch[i]=best(o);$('s'+i).classList.remove('lose');info(i,o);acts(i);put(i,o.c[ch[i]][0],i===0&&S.auto)});
+}
+function info(i,o){const c=o.c[ch[i]],e=$('s'+i).querySelector('.i');
+ e.innerHTML=`<h3>${esc(T(o))}</h3><p class="m">${o.a?esc(o.a)+', ':''}${ym(c[3])}${c[1]?`, 조회 ${num(c[1])}`:''}${c[4]===1?', 인스타 작은 창으로 열려요':''}</p>${c[4]>1?`<p class="hint">사진 옆 화살표를 ${c[4]-1}번 눌러 ${c[4]}번째 장에서 재생하세요</p>`:''}`+(o.c.length>1?`<div class="takes" style="margin-top:8px">${o.c.map((c,j)=>`<button data-j="${j}" aria-pressed="${j===ch[i]}">${c[3].slice(2,7).replace('-','.')} ${ig(c[0])?'인스타'+(c[4]===1?' ↗':''):'영상'}</button>`).join('')}</div>`:'');
+ e.onclick=x=>{const b=x.target.closest('[data-j]');if(b){ch[i]=+b.dataset.j;info(i,o);put(i,o.c[ch[i]][0],true)}}}
+function acts(i){const e=$('s'+i).querySelector('.a');
+ if(S.mode==='two')e.innerHTML=`<div class="vote">${S.who.map((w,p)=>`<button data-p="${p}" aria-pressed="${votes[p]===i}">${esc(w)} 픽</button>`).join('')}</div>`;
+ else e.innerHTML='<button class="pick">이 안무!</button>';
+ e.onclick=x=>{const b=x.target.closest('button');if(!b||lock)return;if(S.mode!=='two')return win(i);votes[+b.dataset.p]=i;acts(0);acts(1);judge()}}
+function judge(){const[a,b]=votes;$('split').hidden=true;if(a===null||b===null)return;
+ if(a===b)return win(a,true);
+ $('split').hidden=false;$('split').innerHTML=`의견이 갈렸어요. 가위바위보 이긴 사람은? ${S.who.map((w,p)=>`<button class="dark" data-p="${p}">${esc(w)}</button>`).join('')}`;
+ $('split').onclick=e=>{const p=e.target.closest('button')?.dataset.p;if(p!==undefined&&!lock)win(votes[p])}}
+function win(i,same){lock=true;$('s'+(1-i)).classList.add('lose');const g=G(),w=g.cur[g.i*2+i],l=g.cur[g.i*2+1-i];
+ g.log.push({w,l,r:label(g),same:!!same,s:g.next.length||g.i?null:[g.cur,g.bye,!!g.pre]});g.next.push(w);g.i++;g.done++;
+ if(g.i*2>=g.cur.length){if(g.cur.length===2&&!g.pre){g.champ=w}else{g.cur=g.pre?shuf([...g.next,...g.bye]):g.next;g.bye=[];g.pre=false;g.next=[];g.i=0}}
+ save();setTimeout(()=>g.champ?finish():match(),matchMedia('(prefers-reduced-motion:reduce)').matches?0:450)}
+$('undo').onclick=()=>{const g=G();if(lock||!g.log.length)return;const x=g.log.pop();
+ if(x.s){[g.cur,g.bye,g.pre]=x.s;g.i=0;g.next=[]}
+ else if(g.i>0){g.i--;g.next.pop()}
+ else{let j=g.log.length-1;while(!g.log[j].s)j--;[g.cur,g.bye,g.pre]=g.log[j].s;g.next=g.log.slice(j).map(y=>y.w);g.i=g.next.length}
+ g.done--;save();match()};
+$('auto').onclick=()=>{S.auto=!S.auto;save();$('auto').setAttribute('aria-pressed',S.auto)};
+$('quit').onclick=()=>{if(lock)return;kill(0);kill(1);cur[0]=cur[1]='';show('setup');draw()};
+document.addEventListener('keydown',e=>{if($('play').hidden||lock||S.mode==='two')return;if(e.key==='ArrowLeft')win(0);if(e.key==='ArrowRight')win(1)});
+
+/* ---------- 결과 ---------- */
+function groups(g){const f=r=>g.log.filter(x=>x.r===r).map(x=>x.l);return[['준우승',f('결승')],['4강',f('4강')],['8강',f('8강')],['16강',f('16강')]].filter(x=>x[1].length)}
+function finish(){const g=G(),o=MAP[g.champ];kill(0);kill(1);show('end');
+ $('wt').textContent=T(o);const s=g.log.filter(x=>x.same).length;
+ $('wm').textContent=`${o.a?o.a+', ':''}${g.keys.length}곡 중 우승!${S.mode==='two'?` ${S.who[0]}·${S.who[1]} 취향 일치율 ${Math.round(s/g.log.length*100)}%`:''}`;
+ frame($('wv'),o.c[best(o)][0],true);$('wsay').textContent='';
+ $('rk').innerHTML=groups(g).map(([t,l])=>`<h2>${t}</h2><ol>${l.map(k=>`<li><button data-k="${esc(k)}"><i style="${th(MAP[k].c[best(MAP[k])][0])}"></i>${esc(full(MAP[k]))}</button></li>`).join('')}</ol>`).join('')}
+$('rk').onclick=e=>{const b=e.target.closest('[data-k]');if(b){$('wv').innerHTML='';preview(MAP[b.dataset.k])}};
+$('copy').onclick=async()=>{const g=G(),o=MAP[g.champ],t=[`태린쌤 안무 월드컵 (${g.keys.length}곡)`,`우승: ${full(o)}`,url(o.c[best(o)][0]),...groups(g).slice(0,3).map(([a,l])=>`${a}: ${l.map(k=>full(MAP[k])).join(' / ')}`)].join('\n');
+ try{await navigator.clipboard.writeText(t);$('wsay').textContent='복사했어요. 톡방에 붙여넣으세요!'}catch{prompt('아래 내용을 복사하세요',t)}};
+$('again').onclick=()=>{$('wv').innerHTML='';newGame(G().keys)};
+$('home').onclick=()=>{$('wv').innerHTML='';S.game=null;save();show('setup');draw()};
+$('start').onclick=()=>newGame(pickLineup().list.map(o=>o.k));
+$('resume').onclick=()=>G().champ?finish():match();
+$('share').hidden=location.protocol!=='https:';
+$('share').onclick=async()=>{const u=location.origin+location.pathname+'#s='+b64(JSON.stringify(Object.fromEntries(KEYS.map(k=>[k,S[k]]))));
+ try{if(navigator.share&&matchMedia('(pointer:coarse)').matches)return await navigator.share({title:'태린쌤 안무 이상형 월드컵',url:u})}catch(e){if(e.name==='AbortError')return}
+ try{await navigator.clipboard.writeText(u);$('say').textContent='링크를 복사했어요. 카톡방에 붙여넣으세요!'}catch{prompt('아래 링크를 복사하세요',u)}};
+if(got){save();$('say').textContent='친구가 고른 설정으로 준비했어요.'}
+if(S.game&&S.game.keys.some(k=>!MAP[k]))S.game=null;
+
+if(FILE){const p=decodeURIComponent(location.pathname),i=p.lastIndexOf('/'),q=s=>"'"+s.replace(/'/g,"'\\''")+"'";$('tip').hidden=false;
+ $('cmd').textContent=`(sleep 1; open 'http://localhost:8000/${encodeURIComponent(p.slice(i+1))}') & python3 -m http.server 8000 --bind 127.0.0.1 -d ${q(p.slice(0,i)||'/')}`;
+ $('cp').onclick=async()=>{try{await navigator.clipboard.writeText($('cmd').textContent);$('cp').textContent='복사했어요'}catch{getSelection().selectAllChildren($('cmd'))}}}
+draw();
+}</script></body></html>
