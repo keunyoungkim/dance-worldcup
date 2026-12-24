@@ -71,7 +71,8 @@ input[type=text],input[type=search],input[type=url]{width:100%;min-height:44px;b
 .add .w{padding-block:32px 48px}
 .add h2{font-size:26px;margin-bottom:6px}.add p{margin:0 0 14px}
 .add form{display:grid;grid-template-columns:2fr 1fr 1fr auto;gap:8px}
-#say{min-height:1.5em;font-weight:700}
+#say,#asay{min-height:1.5em;font-weight:700}#asay{margin-top:10px}
+.hint a{color:inherit}
 
 /* play */
 #play{min-height:100vh;min-height:100dvh;display:flex;flex-direction:column}
@@ -88,7 +89,7 @@ input[type=text],input[type=search],input[type=url]{width:100%;min-height:44px;b
 .side.lose{opacity:.25;filter:grayscale(1)}
 .scr{aspect-ratio:16/9;background:#000;position:relative;border-radius:8px;overflow:hidden}
 .scr iframe,.scr>div{position:absolute;inset:0;width:100%;height:100%;border:0}
-.scr.ig{aspect-ratio:auto;height:min(58vh,560px);background:#fff;overflow:hidden}
+.scr.ig{aspect-ratio:auto;height:min(52vh,560px);background:#fff;overflow:hidden}
 .scr.ig iframe{position:absolute;inset:0 auto auto 50%;width:400px;height:560px;transform:translateX(-50%) scale(var(--z,1));transform-origin:top center}
 .fb{display:grid;place-items:center;background:#000 center/cover}
 .fb a{background:var(--ink);color:#fff;padding:12px 22px;border-radius:999px;font-weight:800;text-decoration:none}
@@ -136,7 +137,7 @@ dialog .scr{border-radius:0}
  <section class="hero"><div class="t">
   <h1>태린쌤 안무<br>이상형 월드컵</h1>
   <p id="sum"></p>
-  <div class="go"><button class="dark" id="start">시작하기</button><button class="line" id="resume" hidden>이어서 하기</button><button class="line" id="share" hidden>이 설정으로 링크 보내기</button></div>
+  <div class="go"><button class="dark" id="start">시작하기</button><button class="line" id="goadd">+ 후보 추가</button><button class="line" id="resume" hidden>이어서 하기</button><button class="line" id="share" hidden>이 설정으로 링크 보내기</button></div>
   <div id="say" role="status"></div>
  </div><div id="mosaic" aria-label="이번 출전곡 미리보기"></div></section>
 
@@ -147,14 +148,15 @@ dialog .scr{border-radius:0}
   <div><h2>둘이 어떻게 고를까요?</h2><div class="seg" id="mode"></div><div class="names" id="names" hidden><input type="text" id="n0" aria-label="첫 번째 사람 이름" maxlength="10"><input type="text" id="n1" aria-label="두 번째 사람 이름" maxlength="10"></div><small id="modeNote"></small></div>
  </div></section>
 
+ <section class="add" id="addsec"><div class="w"><h2>후보 추가</h2><p>목록에 없는 안무는 링크만 넣으면 후보로 들어가요. 유튜브는 제목이 자동으로 채워지고, 여러 링크를 한꺼번에 붙여넣어도 돼요.</p>
+  <form id="addf"><input type="text" inputmode="url" id="au" placeholder="유튜브 또는 인스타 링크 붙여넣기" aria-label="영상 링크" autocomplete="off"><input type="text" id="as" placeholder="노래 제목 (비워도 돼요)" aria-label="노래 제목" autocomplete="off"><input type="text" id="aa" placeholder="가수" aria-label="가수" autocomplete="off"><button class="dark" id="addb">추가</button></form><div id="asay" role="status"></div></div></section>
+
  <section class="pool w">
   <div class="top"><h2>안무 목록</h2><input type="search" id="q" placeholder="노래나 가수 검색" aria-label="노래나 가수 검색"></div>
   <div class="tabs" id="tabs"></div>
   <div id="list"></div>
  </section>
 
- <section class="add"><div class="w"><h2>빠진 안무 직접 올리기</h2><p>유튜브와 인스타 링크 모두 돼요. 음원이 걸린 릴스는 화면 안에서 재생이 막혀 있으면 ‘Instagram에서 보기’로 넘어가요. 올린 안무는 자동으로 고정돼요.</p>
-  <form id="addf"><input type="url" id="au" placeholder="유튜브 또는 인스타 링크" aria-label="영상 링크" required><input type="text" id="as" placeholder="노래 제목" aria-label="노래 제목" required><input type="text" id="aa" placeholder="가수" aria-label="가수"><button class="dark">올리기</button></form></div></section>
 </main>
 
 <main id="play" hidden>
@@ -193,7 +195,7 @@ let got=false;if(location.hash.startsWith('#s=')){try{const x=JSON.parse(unb(loc
 S.pins=S.pins.filter(k=>MAP[k]);S.outs=S.outs.filter(k=>MAP[k]);
 const T=o=>S.names[o.k]||o.s,full=o=>(o.a?o.a+' – ':'')+T(o);
 const yr=c=>c[3].slice(0,4),views=o=>Math.max(...o.c.map(c=>c[1])),kind=c=>!c[0].startsWith('ig:')?3:!c[4]?2:c[4]>1?1:0,only=o=>o.c.every(c=>c[4]===1),best=o=>o.c.reduce((m,c,i)=>kind(c)>kind(o.c[m])||kind(c)===kind(o.c[m])&&c[1]>o.c[m][1]?i:m,0);
-const num=n=>n.toLocaleString('ko-KR'),ym=d=>d.slice(0,4)+'년 '+ +d.slice(5,7)+'월';
+const my=o=>o.k.startsWith('my_');const num=n=>n.toLocaleString('ko-KR'),ym=d=>d.slice(0,4)+'년 '+ +d.slice(5,7)+'월';
 const ig=v=>v.startsWith('ig:'),url=v=>ig(v)?'https://www.instagram.com/p/'+v.slice(3)+'/':'https://www.youtube.com/watch?v='+v;
 const th=v=>ig(v)?'':`background-image:url(https://i.ytimg.com/vi/${v}/mqdefault.jpg)`;
 const shuf=a=>{a=[...a];for(let i=a.length-1;i>0;i--){const j=Math.random()*(i+1)|0;[a[i],a[j]]=[a[j],a[i]]}return a};
@@ -202,7 +204,7 @@ const YEARS=[...new Set(BASE.flatMap(o=>o.c.map(yr)))].sort();
 /* ---------- 출전곡 고르기 ---------- */
 let rnd={};const rk=k=>rnd[k]??=Math.random();
 function pickLineup(){
- const pins=S.pins.filter(k=>!S.outs.includes(k)).map(k=>MAP[k]),inY=o=>!S.years.length||o.c.some(c=>S.years.includes(yr(c)));
+ const pins=S.pins.filter(k=>!S.outs.includes(k)).map(k=>MAP[k]),inY=o=>!S.years.length||my(o)||o.c.some(c=>S.years.includes(yr(c)));
  let r=songs().filter(o=>!S.pins.includes(o.k)&&!S.outs.includes(o.k)&&!only(o)&&inY(o));
  const byV=(a,b)=>views(b)-views(a);
  if(S.order==='views')r.sort(byV);
@@ -232,30 +234,42 @@ function draw(){
  $('sizeNote').textContent=w.join(' ')||`고정 ${L.pins}곡 + 자동으로 ${n-L.pins}곡`;
  $('start').disabled=n<2;$('resume').hidden=!S.game;
  $('mosaic').innerHTML=L.list.slice(0,12).map(o=>`<div class="${th(o.c[best(o)][0])?'':'nt'}" style="${th(o.c[best(o)][0])}"><span>${esc(T(o))}</span></div>`).join('');
- seg('tabs',[['all','전체 '+songs().length],['in','이번 출전 '+n],['pin','고정 '+S.pins.length],['out','제외 '+S.outs.length]],tab,v=>tab=v);
+ seg('tabs',[['all','전체 '+songs().length],['in','이번 출전 '+n],['pin','고정 '+S.pins.length],['out','제외 '+S.outs.length],...(S.mine.length?[['mine','추가한 후보 '+S.mine.length]]:[])],tab,v=>tab=v);
  list(L);
 }
 function list(L=pickLineup()){
  const q=$('q').value.trim().toLowerCase().replace(/\s/g,''),inn=new Set(L.list.map(o=>o.k));
- let r=tab==='in'?L.list:songs().filter(o=>tab==='all'||(tab==='pin'?S.pins:S.outs).includes(o.k));
+ let r=tab==='in'?L.list:songs().filter(o=>tab==='all'||(tab==='mine'?my(o):(tab==='pin'?S.pins:S.outs).includes(o.k)));
  if(q)r=r.filter(o=>(o.a+T(o)+o.s).toLowerCase().replace(/\s/g,'').includes(q));
- $('list').innerHTML=r.map(o=>{const p=S.pins.includes(o.k),x=S.outs.includes(o.k),ds=[...new Set(o.c.map(yr))];
-  return`<div class="row${x?' out':''}" data-k="${esc(o.k)}"><button class="th" data-d="play" style="${th(o.c[best(o)][0])}" aria-label="${esc(full(o))} 미리 보기">${ig(o.c[best(o)][0])?'인스타':''}</button><button class="nm" data-d="name" title="눌러서 이름 바꾸기"><b>${esc(T(o))}</b><span>${o.a?esc(o.a)+', ':''}${ds.join('·')}${o.c.length>1?`, 영상 ${o.c.length}개`:''}${views(o)?`, 조회 ${num(views(o))}`:''}${only(o)?', 인스타에서만 재생':''}</span></button><div class="bt"><button data-d="pin" aria-pressed="${p}">고정</button><button class="x" data-d="out" aria-pressed="${x}">제외</button></div></div>`}).join('')||'<p>해당하는 안무가 없어요.</p>';
+ $('list').innerHTML=r.map(o=>{const p=S.pins.includes(o.k),x=S.outs.includes(o.k),ds=my(o)?['직접 추가']:[...new Set(o.c.map(yr))];
+  return`<div class="row${x?' out':''}" data-k="${esc(o.k)}"><button class="th" data-d="play" style="${th(o.c[best(o)][0])}" aria-label="${esc(full(o))} 미리 보기">${ig(o.c[best(o)][0])?'인스타':''}</button><button class="nm" data-d="name" title="눌러서 이름 바꾸기"><b>${esc(T(o))}</b><span>${o.a?esc(o.a)+', ':''}${ds.join('·')}${o.c.length>1?`, 영상 ${o.c.length}개`:''}${views(o)?`, 조회 ${num(views(o))}`:''}${only(o)?', 인스타에서만 재생':''}</span></button><div class="bt"><button data-d="pin" aria-pressed="${p}">고정</button>${my(o)?'<button data-d="del">삭제</button>':`<button class="x" data-d="out" aria-pressed="${x}">제외</button>`}</div></div>`}).join('')||'<p>해당하는 안무가 없어요.</p>';
 }
 $('list').onclick=e=>{const b=e.target.closest('[data-d]');if(!b)return;const k=b.closest('.row').dataset.k,o=MAP[k],d=b.dataset.d;
  const tg=(n,m)=>{const on=S[n].includes(k);S[n]=on?S[n].filter(x=>x!==k):[...S[n],k];if(!on)S[m]=S[m].filter(x=>x!==k)};
  if(d==='play')return preview(o);
+ if(d==='del'){S.mine=S.mine.filter(x=>x.k!==k);S.pins=S.pins.filter(x=>x!==k);S.outs=S.outs.filter(x=>x!==k);delete S.names[k];if(S.game?.keys.includes(k))S.game=null;if(!S.mine.length&&tab==='mine')tab='all';remap();save();draw();$('asay').textContent=`‘${o.s}’ 후보를 지웠어요.`;return}
  if(d==='name'){const n=prompt('노래 이름을 바꿀까요?',T(o));if(n===null)return;if(n.trim()&&n.trim()!==o.s)S.names[k]=n.trim();else delete S.names[k]}
  if(d==='pin')tg('pins','outs');if(d==='out')tg('outs','pins');
  save();draw();[...document.querySelectorAll('.row')].find(r=>r.dataset.k===k)?.querySelector(`[data-d=${d}]`)?.focus({preventScroll:true})};
 $('q').oninput=()=>list();
 for(const i of[0,1])$('n'+i).onchange=e=>{S.who[i]=e.target.value.trim()||['나','친구'][i];save()};
-$('addf').onsubmit=e=>{e.preventDefault();const u=$('au').value.trim();
- const y=u.match(/(?:v=|youtu\.be\/|shorts\/|embed\/|live\/)([\w-]{11})/),g=u.match(/instagram\.com\/(?:[\w.]+\/)?(?:reels?|p)\/([\w-]+)/),v=y?y[1]:g?'ig:'+g[1]:'';
- if(!v){$('au').setCustomValidity('유튜브나 인스타 영상 링크인지 확인해 주세요.');$('au').reportValidity();return}
- const k='my_'+v;S.mine=S.mine.filter(o=>o.k!==k);S.mine.push({k,a:$('aa').value.trim(),s:$('as').value.trim(),c:[[v,0,0,new Date().toLocaleDateString('sv')]]});
- if(!S.pins.includes(k))S.pins.push(k);S.outs=S.outs.filter(x=>x!==k);remap();save();e.target.reset();tab='pin';draw();$('tabs').scrollIntoView({block:'center'})};
-$('au').oninput=()=>$('au').setCustomValidity('');
+const links=t=>{const r=[];for(const m of t.matchAll(/(?:youtu\.be\/|youtube(?:-nocookie)?\.com\/(?:watch\?(?:[^\s#]*&)?v=|shorts\/|embed\/|live\/))([\w-]{11})(?![\w-])|instagram\.com\/(?:[\w.]+\/)?(?:reels?|p|tv)\/([\w-]{8,20})/g)){const v=m[1]||'ig:'+m[2];if(!r.includes(v))r.push(v)}return r};
+const parseT=t=>{const kw=/choreo|코레오|코래오|안무|댄스|dance|k-?pop|케이팝|학원|cover|커버|class/i,p=t.replace(/\[[^\]]*\]/g,' ').split(/[｜|]/).map(s=>s.trim()).filter(Boolean),s=p.find(x=>/ - /.test(x))||p.find(x=>!kw.test(x))||p[0]||t.trim(),m=s.match(/^(.+?)\s+-\s+(.+)$/);return m?{a:m[1].trim().slice(0,60),s:m[2].trim().slice(0,80)}:{a:'',s:s.slice(0,80)}};
+const oem=async v=>{try{const c=new AbortController,k=setTimeout(()=>c.abort(),6000),r=await fetch('https://www.youtube.com/oembed?format=json&url='+encodeURIComponent('https://www.youtube.com/watch?v='+v),{signal:c.signal});clearTimeout(k);if(r.ok)return parseT(String((await r.json()).title||''));return{bad:r.status}}catch{return{}}};
+let fillV='',au1={s:'',a:''};$('au').oninput=async()=>{$('asay').textContent='';const l=links($('au').value);if(l.length!==1||ig(l[0])||l[0]===fillV)return;const v=fillV=l[0],m=await oem(v);if(fillV!==v)return;if(m.s&&$('as').value===au1.s&&$('aa').value===au1.a){$('as').value=m.s;$('aa').value=m.a;au1=m}};
+$('addf').onsubmit=async e=>{e.preventDefault();const say=t=>$('asay').textContent=t,raw=$('au').value,l=links(raw);
+ if(!l.length)return say(/instagram\.com\/share/.test(raw)?'인스타 공유용 짧은 링크는 안 돼요. 게시물에서 ‘링크 복사’로 가져와 주세요.':'유튜브나 인스타 영상 링크를 넣어 주세요.');
+ if($('addb').disabled)return;$('addb').disabled=true;say('추가하는 중이에요…');const add=[],dup=[],bad=[];
+ for(const v of l){const old=songs().find(o=>o.c.some(c=>c[0]===v));
+  if(old){dup.push(T(old));if(!S.pins.includes(old.k))S.pins.push(old.k);S.outs=S.outs.filter(x=>x!==old.k);continue}
+  let s=l.length===1?$('as').value.trim():'',a=l.length===1?$('aa').value.trim():'';
+  if(!ig(v)){const m=await oem(v);if(m.bad&&m.bad!==429&&m.bad<500){bad.push(m.bad);continue}if(!s){s=m.s||'';a=a||m.a||''}}
+  let n=S.mine.length+1;while(!s&&S.mine.some(o=>o.s==='추가한 안무 '+n))n++;s=s||'추가한 안무 '+n;
+  const k='my_'+v;S.mine.push({k,a,s,c:[[v,0,0,new Date().toLocaleDateString('sv')]]});if(!S.pins.includes(k))S.pins.push(k);S.outs=S.outs.filter(x=>x!==k);add.push(s)}
+ remap();save();$('addb').disabled=false;
+ if(add.length||dup.length){e.target.reset();fillV='';au1={s:'',a:''};$('q').value='';tab=add.length?'mine':'pin';draw()}
+ say([add.length?`${add.length===1?`‘${add[0]}’`:add.length+'곡'} 추가했어요. 다음 대진에 무조건 들어가요.`:'',dup.length?`${dup.map(x=>`‘${x}’`).join(', ')}: 이미 목록에 있어서 고정해 뒀어요.`:'',bad.length?`${bad.length}개는 삭제됐거나 비공개이거나, 다른 사이트 재생을 막아 둔 영상이라 못 넣었어요.`:'',add.length&&S.game?'지금 하던 판에는 안 들어가니 새로 시작해 주세요.':''].filter(Boolean).join(' '))};
+$('goadd').onclick=()=>{$('addsec').scrollIntoView({block:'start',behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'});$('au').focus({preventScroll:true})};
 
 /* ---------- 재생 ---------- */
 let api=null;const ytReady=()=>api??=new Promise(r=>{if(FILE)return r(null);const t=setTimeout(()=>r(null),9000);window.onYouTubeIframeAPIReady=()=>{clearTimeout(t);r(window.YT)};const s=document.createElement('script');s.src='https://www.youtube.com/iframe_api';s.onerror=()=>r(null);document.head.append(s)});
@@ -304,7 +318,7 @@ function match(){
  ks.forEach((k,i)=>{const o=MAP[k];ch[i]=best(o);$('s'+i).classList.remove('lose');info(i,o);acts(i);put(i,o.c[ch[i]][0],i===0&&S.auto)});
 }
 function info(i,o){const c=o.c[ch[i]],e=$('s'+i).querySelector('.i');
- e.innerHTML=`<h3>${esc(T(o))}</h3><p class="m">${o.a?esc(o.a)+', ':''}${ym(c[3])}${c[1]?`, 조회 ${num(c[1])}`:''}${c[4]===1?', 인스타 작은 창으로 열려요':''}</p>${c[4]>1?`<p class="hint">사진 옆 화살표를 ${c[4]-1}번 눌러 ${c[4]}번째 장에서 재생하세요</p>`:''}`+(o.c.length>1?`<div class="takes" style="margin-top:8px">${o.c.map((c,j)=>`<button data-j="${j}" aria-pressed="${j===ch[i]}">${c[3].slice(2,7).replace('-','.')} ${ig(c[0])?'인스타'+(c[4]===1?' ↗':''):'영상'}</button>`).join('')}</div>`:'');
+ e.innerHTML=`<h3>${esc(T(o))}</h3><p class="m">${o.a?esc(o.a)+', ':''}${my(o)?'직접 추가한 후보':ym(c[3])}${c[1]?`, 조회 ${num(c[1])}`:''}${c[4]===1?', 인스타 작은 창으로 열려요':''}</p>${c[4]>1?`<p class="hint">사진 옆 화살표를 ${c[4]-1}번 눌러 ${c[4]}번째 장에서 재생하세요</p>`:''}${ig(c[0])&&my(o)?`<p class="hint">재생이 안 되면 <a href="${url(c[0])}" target="_blank" data-pop>작은 창으로 보기</a></p>`:''}`+(o.c.length>1?`<div class="takes" style="margin-top:8px">${o.c.map((c,j)=>`<button data-j="${j}" aria-pressed="${j===ch[i]}">${c[3].slice(2,7).replace('-','.')} ${ig(c[0])?'인스타'+(c[4]===1?' ↗':''):'영상'}</button>`).join('')}</div>`:'');
  e.onclick=x=>{const b=x.target.closest('[data-j]');if(b){ch[i]=+b.dataset.j;info(i,o);put(i,o.c[ch[i]][0],true)}}}
 function acts(i){const e=$('s'+i).querySelector('.a');
  if(S.mode==='two')e.innerHTML=`<div class="vote">${S.who.map((w,p)=>`<button data-p="${p}" aria-pressed="${votes[p]===i}">${esc(w)} 픽</button>`).join('')}</div>`;
